@@ -225,14 +225,10 @@ jobs:
           if-no-files-found: error
 
   # Plausible Analytics' production image, built cold and then rebuilt after a source edit.
-  # The cold and cached Docker builds run in separate jobs, so the cached build starts on a fresh runner
-  # and providers that keep builder state between jobs save it when the first job ends.
-  docker-cold:
+  docker:
     needs: setup
     if: ${{ fromJSON(needs.setup.outputs.docker).include[0] }}
-    name: docker cold ${{ matrix.label }} (${{ matrix.rep }})
-    runs-on: ${{ matrix.label }}
-    timeout-minutes: 30
+    name: docker ${{ matrix.label }} (${{ matrix.rep }})
     # Depot authenticates with an OIDC token from GitHub.
     permissions:
       contents: read
@@ -241,112 +237,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix: ${{ fromJSON(needs.setup.outputs.docker) }}
-    env:
-      DOCKER_SCOPE: docker-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.slug }}-${{ matrix.rep }}
-      DOCKER_CACHE: ${{ matrix.docker_cache || 'gha' }}
-      DOCKER_CACHE_URL: ${{ matrix.docker_cache_url }}
-    steps:
-      - uses: actions/checkout@v7
-      - uses: jdx/mise-action@v5
-      # Each provider's own way of keeping Docker layers between jobs (docker_cache in providers.json);
-      # the rest use the GitHub Actions cache, which most providers serve from their own storage.
-      - name: Set up Docker Buildx
-        if: ${{ !matrix.docker_cache }}
-        uses: docker/setup-buildx-action@v4
-      - name: Expose the Actions cache to Docker
-        if: ${{ !matrix.docker_cache }}
-        uses: crazy-max/ghaction-github-runtime@v4
-      - name: Set up Docker builder (Blacksmith)
-        if: ${{ matrix.docker_cache == 'blacksmith' }}
-        uses: useblacksmith/setup-docker-builder@v2
-        with:
-          cache-key: ${{ env.DOCKER_SCOPE }}
-      - name: Set up Docker builder (FlameWill)
-        if: ${{ matrix.docker_cache == 'flamewill' }}
-        uses: flamewill/setup-docker-builder@v1
-        with:
-          cache-key: ${{ env.DOCKER_SCOPE }}
-      - name: Set up Docker builder (Depot)
-        if: ${{ matrix.docker_cache == 'depot' }}
-        uses: depot/use-action@v1
-        with:
-          project: ${{ matrix.depot_project }}
-      # Namespace runners already point Docker at Namespace's remote builders, and Groundbox keeps the
-      # default builder's layers between jobs, so neither sets up a builder.
-      - name: Cold build
-        continue-on-error: true
-        env:
-          BENCH_SLUG: ${{ matrix.slug }}
-          BENCH_REP: ${{ matrix.rep }}
-        run: python bench/docker.py cold "$DOCKER_SCOPE"
-      - uses: actions/upload-artifact@v7
-        with:
-          name: docker-cold-${{ matrix.slug }}-${{ matrix.rep }}
-          path: ${{ runner.temp }}/docker-cold.json
-
-  docker-cached:
-    needs: [setup, docker-cold]
-    if: ${{ !cancelled() && fromJSON(needs.setup.outputs.docker).include[0] }}
-    name: docker cached ${{ matrix.label }} (${{ matrix.rep }})
-    runs-on: ${{ matrix.label }}
-    timeout-minutes: 30
-    # Depot authenticates with an OIDC token from GitHub.
-    permissions:
-      contents: read
-      actions: read
-      id-token: write
-    strategy:
-      fail-fast: false
-      matrix: ${{ fromJSON(needs.setup.outputs.docker) }}
-    env:
-      DOCKER_SCOPE: docker-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.slug }}-${{ matrix.rep }}
-      DOCKER_CACHE: ${{ matrix.docker_cache || 'gha' }}
-      DOCKER_CACHE_URL: ${{ matrix.docker_cache_url }}
-    steps:
-      - uses: actions/checkout@v7
-      - uses: jdx/mise-action@v5
-      # Each provider's own way of keeping Docker layers between jobs (docker_cache in providers.json);
-      # the rest use the GitHub Actions cache, which most providers serve from their own storage.
-      - name: Set up Docker Buildx
-        if: ${{ !matrix.docker_cache }}
-        uses: docker/setup-buildx-action@v4
-      - name: Expose the Actions cache to Docker
-        if: ${{ !matrix.docker_cache }}
-        uses: crazy-max/ghaction-github-runtime@v4
-      - name: Set up Docker builder (Blacksmith)
-        if: ${{ matrix.docker_cache == 'blacksmith' }}
-        uses: useblacksmith/setup-docker-builder@v2
-        with:
-          cache-key: ${{ env.DOCKER_SCOPE }}
-      - name: Set up Docker builder (FlameWill)
-        if: ${{ matrix.docker_cache == 'flamewill' }}
-        uses: flamewill/setup-docker-builder@v1
-        with:
-          cache-key: ${{ env.DOCKER_SCOPE }}
-      - name: Set up Docker builder (Depot)
-        if: ${{ matrix.docker_cache == 'depot' }}
-        uses: depot/use-action@v1
-        with:
-          project: ${{ matrix.depot_project }}
-      # Namespace runners already point Docker at Namespace's remote builders, and Groundbox keeps the
-      # default builder's layers between jobs, so neither sets up a builder.
-      - uses: actions/download-artifact@v8
-        continue-on-error: true
-        with:
-          name: docker-cold-${{ matrix.slug }}-${{ matrix.rep }}
-          path: ${{ runner.temp }}/cold
-      - name: Cached build
-        env:
-          BENCH_SLUG: ${{ matrix.slug }}
-          BENCH_REP: ${{ matrix.rep }}
-        run: python bench/docker.py cached "$DOCKER_SCOPE" "$RUNNER_TEMP/cold/docker-cold.json"
-      - uses: actions/upload-artifact@v7
-        with:
-          name: docker-${{ matrix.slug }}-${{ matrix.rep }}
-          path: ${{ runner.temp }}/docker.json
+    uses: ./.github/workflows/docker.yml
+    with:
+      runner: ${{ toJSON(matrix) }}
 
   # timeout-minutes doesn't count the time a job waits for a runner, so a provider that stops picking up
-  # jobs would otherwise hold this run, and every run queued behind it, for up to a day.
+  # jobs would otherwise hold this run, and every run queued behind it, for up to a day. Once nothing is
+  # running and every unfinished job has waited STUCK_MINUTES for a runner, or after LIMIT_MINUTES, this
+  # cancels the run, and analyze still publishes the results that finished.
   watchdog:
     needs: setup
     if: ${{ needs.setup.outputs.any == 'true' }}
@@ -355,9 +253,10 @@ jobs:
     permissions:
       actions: write
     steps:
-      - name: Cancel the run if it takes too long
+      - name: Cancel the run if it's stuck or takes too long
         env:
           GH_TOKEN: ${{ github.token }}
+          STUCK_MINUTES: 30
           LIMIT_MINUTES: 180
         run: |
           attempt="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT"
@@ -365,9 +264,18 @@ jobs:
           open=""
           while true; do
             if jobs=$(gh api --paginate "$attempt/jobs?per_page=50" \
-                --jq '.jobs[] | select(.status != "completed" and .name != "watchdog" and .name != "analyze") | "\(.name): \(.status)"'); then
-              open=$jobs
+                --jq '.jobs[] | select(.name != "watchdog" and .name != "analyze") | [.status, (.created_at | fromdate), (.completed_at // .created_at | fromdate), .name] | @tsv'); then
+              open=$(awk -F'\t' '$1 != "completed" {print $4}' <<<"$jobs")
               [ -z "$open" ] && exit 0
+              # A cached Docker build only appears once its cold build completes, so a job that just
+              # completed counts as activity too.
+              active=$(awk -F'\t' -v now="$(date +%s)" -v wait=$(( STUCK_MINUTES * 60 )) \
+                '$1 == "in_progress" || ($1 != "completed" && now - $2 < wait) || ($1 == "completed" && now - $3 < 300)' <<<"$jobs")
+              if [ -z "$active" ]; then
+                echo "::error::Cancelled the run: nothing is running, and these have waited over $STUCK_MINUTES minutes for a runner:%0A${open//$'\n'/%0A}"
+                gh run cancel "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY"
+                exit 1
+              fi
             fi
             if [ $(( $(date +%s) - started )) -ge $(( LIMIT_MINUTES * 60 )) ]; then
               echo "::error::Cancelled the run after $LIMIT_MINUTES minutes. Still unfinished:%0A${open//$'\n'/%0A}"
@@ -378,8 +286,9 @@ jobs:
           done
 
   analyze:
-    needs: [setup, bench, bench-buildkite, bench-circleci, docker-cached]
-    if: ${{ !cancelled() && needs.setup.outputs.any == 'true' }}
+    needs: [setup, bench, bench-buildkite, bench-circleci, docker]
+    # Runs when the watchdog cancels the run, so the runners that finished are still published.
+    if: ${{ always() && needs.setup.outputs.any == 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     permissions:
