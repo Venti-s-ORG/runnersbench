@@ -784,7 +784,7 @@
       "price_per_minute": 0.001,
       "billing": {"increment_seconds": 1},
       "enabled": true,
-      "notes": "coreload.com. Ubuntu 24.04, 4 vCPU (bursts up to 275% across AMD Zen 5 bare-metal host pool), 8 GB nominal (7 GiB usable), 100 GB NVMe, a fresh KVM microVM per job. Billed per second, no plan or seat fee.",
+      "notes": "coreload.com. Ubuntu 24.04, 4 vCPU on 1 dedicated AMD Zen 5 core, which can burst onto idle cores in the host, 8 GB (7 GiB usable), 100 GB NVMe, a fresh KVM microVM per job. Billed per second, no plan or seat fee.",
       "pricing_source": "https://coreload.com/pricing/"
     }
   ]
