@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T15:56:14.606556+00:00",
- "sample_count": 154,
+ "generated_at": "2026-12-28T21:45:04.107801+00:00",
+ "sample_count": 157,
  "benchmark_versions": [
   6
  ],
@@ -16,6 +16,10 @@
   {
    "run_id": "52318962350",
    "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52318962350"
+  },
+  {
+   "run_id": "52391019254",
+   "url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52391019254"
   }
  ],
  "metrics": [
@@ -3812,103 +3816,103 @@
    "medians": {
     "ci_job": null,
     "ci_cost": null,
-    "zod_test": 36.22276582799998,
-    "posthog_typecheck": 20.804960100000017,
-    "posthog_lint": 6.119064278999929,
-    "redis_build": 29.27172781600001,
+    "zod_test": 35.902715339,
+    "posthog_typecheck": 21.370383220000008,
+    "posthog_lint": 6.091527288000009,
+    "redis_build": 29.29527564899999,
     "docker_build": null,
     "docker_cached": null,
-    "queue": 9.0,
-    "apt_install": 2.852867616999987,
-    "cache_restore": 3.2911951541900635,
-    "cache_save": 1.569246768951416,
-    "cpu_single": 6847.91,
-    "cpu_multi": 14320.14,
-    "memory": 22619.31,
-    "seq_read": 28181.607144,
-    "seq_write": 13239.582545,
-    "rand_read": 485794.747017,
-    "rand_write": 471118.792081,
-    "fsync": 84114.888511,
-    "download": 99.42031801323603
+    "queue": 10.0,
+    "apt_install": 2.841651216999992,
+    "cache_restore": 3.3374576568603516,
+    "cache_save": 1.5489685535430908,
+    "cpu_single": 6874.51,
+    "cpu_multi": 14363.79,
+    "memory": 22823.35,
+    "seq_read": 28963.513092,
+    "seq_write": 13647.42423,
+    "rand_read": 480811.012599,
+    "rand_write": 464025.464969,
+    "fsync": 85528.547145,
+    "download": 99.01220826154282
    },
    "ranges": {
     "ci_job": null,
     "ci_cost": null,
     "zod_test": [
-     35.92056917100001,
-     36.39568142999997
+     35.87688337700001,
+     36.11788647000003
     ],
     "posthog_typecheck": [
-     20.695842183999957,
-     23.27716055900001
+     20.600179185000002,
+     21.437924871999996
     ],
     "posthog_lint": [
-     6.067207101999884,
-     6.239058943999964
+     6.042491564000102,
+     6.094319127000006
     ],
     "redis_build": [
-     29.211317134999945,
-     29.356664142
+     29.271192043000042,
+     29.51316197699998
     ],
     "docker_build": null,
     "docker_cached": null,
     "queue": [
-     8.0,
-     10.0
+     9.0,
+     15.0
     ],
     "apt_install": [
-     2.640541911000014,
-     2.98071822
+     2.568845195999998,
+     2.957052592
     ],
     "cache_restore": [
-     3.2838149070739746,
-     3.672473669052124
+     3.3098573684692383,
+     3.3824894428253174
     ],
     "cache_save": [
-     1.5552995204925537,
-     1.6944475173950195
+     1.5457146167755127,
+     1.600982427597046
     ],
     "cpu_single": [
-     6830.42,
-     6863.68
+     6871.51,
+     6890.7
     ],
     "cpu_multi": [
-     14249.13,
-     14351.85
+     14345.09,
+     14372.38
     ],
     "memory": [
-     22397.51,
-     23813.3
+     20476.09,
+     23932.21
     ],
     "seq_read": [
-     28136.731082,
-     29928.418305
+     27028.460135,
+     30011.250287
     ],
     "seq_write": [
-     12935.046774,
-     14170.104628
+     12991.452642,
+     14754.153492
     ],
     "rand_read": [
-     480635.824278,
-     488262.915806
+     476867.275515,
+     483350.976602
     ],
     "rand_write": [
-     463011.9992,
-     473789.014066
+     460422.30518,
+     468153.523098
     ],
     "fsync": [
-     82370.162984,
-     84881.311869
+     84303.069693,
+     86480.251975
     ],
     "download": [
-     98.7610771063495,
-     101.37904558240335
+     98.04025622658143,
+     99.80883242726858
     ]
    },
    "sample_count": 3,
-   "measured_at": "2026-12-28T14:49:31.883841+00:00",
-   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52318962350",
+   "measured_at": "2026-12-28T21:39:04.602624+00:00",
+   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52391019254",
    "website": "https://coreload.com/"
   },
   {
@@ -3936,103 +3940,227 @@
    "medians": {
     "ci_job": null,
     "ci_cost": null,
-    "zod_test": 28.560382495,
-    "posthog_typecheck": 15.448706114000004,
-    "posthog_lint": 4.438562364000006,
-    "redis_build": 21.38329308699997,
+    "zod_test": 28.73104856499998,
+    "posthog_typecheck": 15.175659153000026,
+    "posthog_lint": 4.432989673000037,
+    "redis_build": 21.519678604999996,
     "docker_build": null,
     "docker_cached": null,
     "queue": 10.0,
-    "apt_install": 2.758984278,
-    "cache_restore": 3.195189952850342,
-    "cache_save": 1.4622118473052979,
-    "cpu_single": 6861.74,
-    "cpu_multi": 27287.28,
-    "memory": 23513.05,
-    "seq_read": 29869.212661,
-    "seq_write": 13873.397181,
-    "rand_read": 532849.14339,
-    "rand_write": 510661.155923,
-    "fsync": 97016.69833,
-    "download": 99.42638439244065
+    "apt_install": 2.764206528999999,
+    "cache_restore": 3.15208101272583,
+    "cache_save": 1.4604642391204834,
+    "cpu_single": 6857.82,
+    "cpu_multi": 27291.36,
+    "memory": 23480.92,
+    "seq_read": 30427.087806,
+    "seq_write": 13937.491581,
+    "rand_read": 525723.418439,
+    "rand_write": 514646.556896,
+    "fsync": 95313.668633,
+    "download": 100.07468144155618
    },
    "ranges": {
     "ci_job": null,
     "ci_cost": null,
     "zod_test": [
-     28.558490018999976,
-     28.942291802
+     28.71191072099998,
+     28.946121247000008
     ],
     "posthog_typecheck": [
-     14.86318797399997,
-     17.40361906000001
+     14.928583479000054,
+     17.38643115000002
     ],
     "posthog_lint": [
-     4.428426777999903,
-     4.493377121999998
+     4.41677069800005,
+     4.4388616820000095
     ],
     "redis_build": [
-     21.370217787,
-     21.714710420000017
+     21.433844116000046,
+     21.613185618000017
     ],
     "docker_build": null,
     "docker_cached": null,
     "queue": [
      9.0,
-     10.0
+     12.0
     ],
     "apt_install": [
-     2.7394923340000332,
-     2.8891627270000413
+     2.5931144460000013,
+     2.83762982799999
     ],
     "cache_restore": [
-     3.1120996475219727,
-     3.2813823223114014
+     3.1029231548309326,
+     3.209801197052002
     ],
     "cache_save": [
-     1.4094054698944092,
-     1.4678657054901123
+     1.4566810131072998,
+     1.4779019355773926
     ],
     "cpu_single": [
-     6852.19,
-     6864.41
+     6850.36,
+     6868.84
     ],
     "cpu_multi": [
-     27181.52,
-     27369.63
+     27259.83,
+     27391.83
     ],
     "memory": [
-     23487.56,
-     24365.81
+     23355.49,
+     23529.54
     ],
     "seq_read": [
-     29466.656219,
-     31110.713783
+     29840.134092,
+     31094.986192
     ],
     "seq_write": [
-     13815.593398,
-     14448.988659
+     13836.911601,
+     14167.728172
     ],
     "rand_read": [
-     511786.547563,
-     540006.466236
+     517696.686888,
+     526016.998867
     ],
     "rand_write": [
-     507266.582228,
-     514860.875942
+     512366.042264,
+     518336.910873
     ],
     "fsync": [
-     95467.653235,
-     97898.010199
+     95124.487551,
+     96287.271273
     ],
     "download": [
-     98.66876879819036,
-     101.21590037632123
+     99.90775739092827,
+     101.04525143800008
     ]
    },
    "sample_count": 3,
-   "measured_at": "2026-12-28T14:49:31.698919+00:00",
-   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52318962350",
+   "measured_at": "2026-12-28T21:39:01.466111+00:00",
+   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52391019254",
+   "website": "https://coreload.com/"
+  },
+  {
+   "provider": "coreload",
+   "provider_name": "Coreload Lite",
+   "label": "coreload-lite-4vcpu-8gb",
+   "arch": "x64",
+   "platform": "x64",
+   "price_per_minute": 0.001,
+   "billing": "per second",
+   "pricing_caveat": null,
+   "cpu_models": [
+    "AMD Ryzen 7 9700X 8-Core Processor"
+   ],
+   "vcpus": 4,
+   "memory_gib": 7.0,
+   "disk_gb": 112,
+   "virtualization": "kvm",
+   "location": "Gravelines, FR",
+   "coordinates": [
+    50.9865,
+    2.1281
+   ],
+   "network": "AS16276 OVH SAS",
+   "medians": {
+    "ci_job": null,
+    "ci_cost": null,
+    "zod_test": 34.345387243999994,
+    "posthog_typecheck": 24.920429237000008,
+    "posthog_lint": 6.251655625999973,
+    "redis_build": 30.373899498000014,
+    "docker_build": null,
+    "docker_cached": null,
+    "queue": 15.0,
+    "apt_install": 2.796569981000001,
+    "cache_restore": 3.634093761444092,
+    "cache_save": 1.6465818881988525,
+    "cpu_single": 6845.1,
+    "cpu_multi": 18731.82,
+    "memory": 16154.52,
+    "seq_read": 29906.679279,
+    "seq_write": 14192.680954,
+    "rand_read": 528812.54583,
+    "rand_write": 512466.835544,
+    "fsync": 99032.89671,
+    "download": 82.70034088881366
+   },
+   "ranges": {
+    "ci_job": null,
+    "ci_cost": null,
+    "zod_test": [
+     34.190606713999955,
+     34.49061920099996
+    ],
+    "posthog_typecheck": [
+     24.649398603999998,
+     25.05497264799999
+    ],
+    "posthog_lint": [
+     6.157519681999986,
+     6.307413363999984
+    ],
+    "redis_build": [
+     30.342042743000007,
+     30.427795738000015
+    ],
+    "docker_build": null,
+    "docker_cached": null,
+    "queue": [
+     10.0,
+     16.0
+    ],
+    "apt_install": [
+     2.563209666999999,
+     2.826265847000002
+    ],
+    "cache_restore": [
+     3.6326422691345215,
+     3.931927442550659
+    ],
+    "cache_save": [
+     1.634718656539917,
+     1.6588802337646484
+    ],
+    "cpu_single": [
+     6824.02,
+     6855.48
+    ],
+    "cpu_multi": [
+     18637.47,
+     18854.01
+    ],
+    "memory": [
+     16112.53,
+     16344.43
+    ],
+    "seq_read": [
+     29686.912401,
+     29951.974743
+    ],
+    "seq_write": [
+     14031.012091,
+     14197.084386
+    ],
+    "rand_read": [
+     516763.94907,
+     530683.687754
+    ],
+    "rand_write": [
+     511713.685754,
+     517357.642824
+    ],
+    "fsync": [
+     97448.055194,
+     100383.461654
+    ],
+    "download": [
+     81.89298613228173,
+     83.62109850980004
+    ]
+   },
+   "sample_count": 3,
+   "measured_at": "2026-12-28T21:39:06.985531+00:00",
+   "run_url": "https://github.com/lockyer-labs/runnersbench/actions/runs/52391019254",
    "website": "https://coreload.com/"
   },
   {
@@ -7281,37 +7409,55 @@
   },
   {
    "label": "coreload-fast-4core-4thread-16gb",
-   "run_id": "52318962350",
+   "run_id": "52391019254",
    "benchmark": "docker",
    "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
   },
   {
    "label": "coreload-fast-4core-4thread-16gb",
-   "run_id": "52318962350",
+   "run_id": "52391019254",
    "benchmark": "docker",
    "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
   },
   {
    "label": "coreload-fast-4core-4thread-16gb",
-   "run_id": "52318962350",
+   "run_id": "52391019254",
    "benchmark": "docker",
    "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
   },
   {
    "label": "coreload-fast-2core-4thread-8gb",
-   "run_id": "52318962350",
+   "run_id": "52391019254",
    "benchmark": "docker",
    "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
   },
   {
    "label": "coreload-fast-2core-4thread-8gb",
-   "run_id": "52318962350",
+   "run_id": "52391019254",
    "benchmark": "docker",
    "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
   },
   {
    "label": "coreload-fast-2core-4thread-8gb",
-   "run_id": "52318962350",
+   "run_id": "52391019254",
+   "benchmark": "docker",
+   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
+  },
+  {
+   "label": "coreload-lite-4vcpu-8gb",
+   "run_id": "52391019254",
+   "benchmark": "docker",
+   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
+  },
+  {
+   "label": "coreload-lite-4vcpu-8gb",
+   "run_id": "52391019254",
+   "benchmark": "docker",
+   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
+  },
+  {
+   "label": "coreload-lite-4vcpu-8gb",
+   "run_id": "52391019254",
    "benchmark": "docker",
    "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
   }
