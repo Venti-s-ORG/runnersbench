@@ -420,9 +420,10 @@
           "artifactcache.actions.githubusercontent.com",
           "results-receiver.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 0.9296841590000007,
-        "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1",
-        "unique_edit": true
+        "fetch_seconds": 0.9378776300000027,
+        "build_seconds": 331.283104655,
+        "unique_edit": true,
+        "cached_seconds": 86.521235502
       }
     },
     "only": null,
@@ -436,7 +437,21 @@
     "timing": {
       "queue_seconds": 12.0,
       "job_seconds": 419.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52394494254",
+          "run_attempt": "1",
+          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
+        },
+        "started_at": "2026-12-28T22:00:18.115826+00:00"
+      }
+    ]
   },
   {
     "schema_version": 1,
@@ -859,9 +874,10 @@
           "artifactcache.actions.githubusercontent.com",
           "results-receiver.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 1.205434641,
-        "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1",
-        "unique_edit": true
+        "fetch_seconds": 0.9891504429999998,
+        "build_seconds": 301.30154992999996,
+        "unique_edit": true,
+        "cached_seconds": 91.96208864799999
       }
     },
     "only": null,
@@ -875,7 +891,21 @@
     "timing": {
       "queue_seconds": 16.0,
       "job_seconds": 419.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52394494254",
+          "run_attempt": "1",
+          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
+        },
+        "started_at": "2026-12-28T22:00:19.280711+00:00"
+      }
+    ]
   },
   {
     "schema_version": 1,
@@ -1298,9 +1328,10 @@
           "artifactcache.actions.githubusercontent.com",
           "results-receiver.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 0.9245744649999992,
-        "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1",
-        "unique_edit": true
+        "fetch_seconds": 0.9208407560000005,
+        "build_seconds": 300.12990541100004,
+        "unique_edit": true,
+        "cached_seconds": 82.62608657800001
       }
     },
     "only": null,
@@ -1314,6 +1345,20 @@
     "timing": {
       "queue_seconds": 16.0,
       "job_seconds": 410.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52394494254",
+          "run_attempt": "1",
+          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
+        },
+        "started_at": "2026-12-28T22:00:21.295154+00:00"
+      }
+    ]
   }
 ]

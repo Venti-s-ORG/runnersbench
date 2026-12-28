@@ -291,12 +291,13 @@
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
         "cache": "gha",
         "cache_hosts": [
-          "172.19.70.220",
+          "10.145.114.109",
           "results-receiver.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 0.6697207990000003,
-        "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1",
-        "unique_edit": true
+        "fetch_seconds": 0.8195431450000008,
+        "build_seconds": 351.42310497299997,
+        "unique_edit": true,
+        "cached_seconds": 70.732460175
       }
     },
     "only": null,
@@ -310,7 +311,21 @@
     "timing": {
       "queue_seconds": 55.0,
       "job_seconds": 576.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52394494254",
+          "run_attempt": "1",
+          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
+        },
+        "started_at": "2026-12-28T22:00:26.142660+00:00"
+      }
+    ]
   },
   {
     "schema_version": 1,
@@ -604,12 +619,13 @@
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
         "cache": "gha",
         "cache_hosts": [
-          "172.25.57.78",
+          "172.30.16.216",
           "results-receiver.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 0.6903947359999947,
-        "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1",
-        "unique_edit": true
+        "fetch_seconds": 0.6960759030000006,
+        "build_seconds": 369.125944844,
+        "unique_edit": true,
+        "cached_seconds": 81.31234631000001
       }
     },
     "only": null,
@@ -623,7 +639,21 @@
     "timing": {
       "queue_seconds": 57.0,
       "job_seconds": 581.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52394494254",
+          "run_attempt": "1",
+          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
+        },
+        "started_at": "2026-12-28T22:00:26.021461+00:00"
+      }
+    ]
   },
   {
     "schema_version": 1,
@@ -917,12 +947,13 @@
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
         "cache": "gha",
         "cache_hosts": [
-          "172.30.129.93",
+          "172.26.58.106",
           "results-receiver.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 0.8139781740000025,
-        "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1",
-        "unique_edit": true
+        "fetch_seconds": 0.6739208350000006,
+        "build_seconds": 358.740004207,
+        "unique_edit": true,
+        "cached_seconds": 78.381019482
       }
     },
     "only": null,
@@ -936,6 +967,20 @@
     "timing": {
       "queue_seconds": 22.0,
       "job_seconds": 590.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52394494254",
+          "run_attempt": "1",
+          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
+        },
+        "started_at": "2026-12-28T22:00:28.823826+00:00"
+      }
+    ]
   }
 ]

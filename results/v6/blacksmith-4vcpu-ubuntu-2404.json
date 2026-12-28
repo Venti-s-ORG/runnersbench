@@ -535,9 +535,10 @@
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
         "cache": "blacksmith",
-        "fetch_seconds": 0.43556452900000053,
-        "error": "docker buildx build exited 1: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1",
-        "unique_edit": true
+        "fetch_seconds": 0.29955785099999943,
+        "build_seconds": 121.151144858,
+        "unique_edit": true,
+        "cached_seconds": 24.724550027
       }
     },
     "only": null,
@@ -551,7 +552,21 @@
     "timing": {
       "queue_seconds": 9.0,
       "job_seconds": 292.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52394494254",
+          "run_attempt": "1",
+          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
+        },
+        "started_at": "2026-12-28T22:00:08.351388+00:00"
+      }
+    ]
   },
   {
     "schema_version": 1,
@@ -1090,9 +1105,10 @@
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
         "cache": "blacksmith",
-        "fetch_seconds": 0.45627903699999983,
-        "error": "docker buildx build exited 1: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1",
-        "unique_edit": true
+        "fetch_seconds": 0.2971496050000013,
+        "build_seconds": 126.08196664500001,
+        "unique_edit": true,
+        "cached_seconds": 22.931251818
       }
     },
     "only": null,
@@ -1106,7 +1122,21 @@
     "timing": {
       "queue_seconds": 10.0,
       "job_seconds": 317.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52394494254",
+          "run_attempt": "1",
+          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
+        },
+        "started_at": "2026-12-28T22:00:09.687279+00:00"
+      }
+    ]
   },
   {
     "schema_version": 1,
@@ -1645,9 +1675,10 @@
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
         "cache": "blacksmith",
-        "fetch_seconds": 0.28806956799999917,
-        "error": "docker buildx build exited 1: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1",
-        "unique_edit": true
+        "fetch_seconds": 0.39304772999999926,
+        "build_seconds": 127.67669899100001,
+        "unique_edit": true,
+        "cached_seconds": 28.313670606000002
       }
     },
     "only": null,
@@ -1661,6 +1692,20 @@
     "timing": {
       "queue_seconds": 9.0,
       "job_seconds": 324.0
-    }
+    },
+    "updates": [
+      {
+        "benchmarks": [
+          "docker"
+        ],
+        "github": {
+          "repository": "lockyer-labs/runnersbench",
+          "run_id": "52394494254",
+          "run_attempt": "1",
+          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
+        },
+        "started_at": "2026-12-28T22:00:09.386969+00:00"
+      }
+    ]
   }
 ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T21:45:04.107801+00:00",
+ "generated_at": "2026-12-28T22:40:42.203446+00:00",
  "sample_count": 157,
  "benchmark_versions": [
   6
@@ -174,14 +174,14 @@
    ],
    "network": "AS209378 Inios Oy",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 208.04748141900004,
+    "ci_cost": 0.084,
     "zod_test": 27.41192722100004,
     "posthog_typecheck": 16.098951269999986,
     "posthog_lint": 4.321753227000016,
     "redis_build": 21.940076162000025,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 117.566573696,
+    "docker_cached": 22.684185577,
     "queue": 10.0,
     "apt_install": 4.0666927940000015,
     "cache_restore": 2.1207950115203857,
@@ -197,8 +197,14 @@
     "download": 244.53368962283173
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     207.388078849,
+     210.72575483300005
+    ],
+    "ci_cost": [
+     0.0836,
+     0.0848
+    ],
     "zod_test": [
      22.927819520000014,
      28.73980283399999
@@ -215,8 +221,14 @@
      19.035221285000006,
      22.476270274
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     115.94421913900001,
+     118.26886137599999
+    ],
+    "docker_cached": [
+     22.126278935,
+     25.365777616
+    ],
     "queue": [
      10.0,
      11.0
@@ -298,14 +310,14 @@
    ],
    "network": "AS20454 SECURED SERVERS LLC",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 567.780112885,
+    "ci_cost": 0.05500000000000001,
     "zod_test": 89.85630819200003,
     "posthog_typecheck": 58.14417085399998,
     "posthog_lint": 11.161350698000007,
     "redis_build": 54.102898177000014,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 301.57221523100003,
+    "docker_cached": 46.19413718199999,
     "queue": 12.0,
     "apt_install": 12.680825453999997,
     "cache_restore": 5.2654032707214355,
@@ -321,8 +333,14 @@
     "download": 196.56583598090506
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     553.0957879870001,
+     585.759990602
+    ],
+    "ci_cost": [
+     0.05,
+     0.05500000000000001
+    ],
     "zod_test": [
      87.115862376,
      97.78657180600004
@@ -339,8 +357,14 @@
      51.459493364999986,
      54.43802441400001
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     298.710125525,
+     317.370000149
+    ],
+    "docker_cached": [
+     45.892760152,
+     51.781220246000004
+    ],
     "queue": [
      10.0,
      12.0
@@ -422,14 +446,14 @@
    ],
    "network": "AS14618 Amazon.com, Inc.",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 325.85238803,
+    "ci_cost": 0.0654,
     "zod_test": 38.58886163799997,
     "posthog_typecheck": 21.966310695000004,
     "posthog_lint": 5.71085290100001,
     "redis_build": 32.30868242599999,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 190.80573176800002,
+    "docker_cached": 36.577663379,
     "queue": 3.0,
     "apt_install": 4.023358276,
     "cache_restore": 2.3897387981414795,
@@ -445,8 +469,14 @@
     "download": 542.4195943107542
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     323.8439719489999,
+     327.848010346
+    ],
+    "ci_cost": [
+     0.0652,
+     0.0658
+    ],
     "zod_test": [
      38.483146860999966,
      38.74982287400002
@@ -463,8 +493,14 @@
      31.325854588,
      33.03429261400001
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     190.09393293899998,
+     191.222609909
+    ],
+    "docker_cached": [
+     35.643705247999996,
+     37.042934207
+    ],
     "queue": [
      3.0,
      3.0
@@ -546,14 +582,14 @@
    ],
    "network": "AS16509 Amazon.com, Inc.",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 323.25461159300005,
+    "ci_cost": 0.0154,
     "zod_test": 50.37993357500005,
     "posthog_typecheck": 28.883105165000018,
     "posthog_lint": 7.487709418000037,
     "redis_build": 39.70722362699999,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 168.226126059,
+    "docker_cached": 28.766723199000005,
     "queue": 28.0,
     "apt_install": 6.042795806999997,
     "cache_restore": 4.127348899841309,
@@ -569,8 +605,14 @@
     "download": 690.4732942202031
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     319.93452179,
+     329.39810977900004
+    ],
+    "ci_cost": [
+     0.0154,
+     0.0154
+    ],
     "zod_test": [
      49.998922924,
      50.951909905000036
@@ -587,8 +629,14 @@
      39.70109542999998,
      40.898966238000014
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     165.59679085,
+     170.141008591
+    ],
+    "docker_cached": [
+     28.61107236299999,
+     29.178815506000007
+    ],
     "queue": [
      27.0,
      30.0
@@ -671,14 +719,14 @@
    ],
    "network": "AS8075 Microsoft Corporation",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 419.9875793909999,
+    "ci_cost": 0.064,
     "zod_test": 65.69795720399998,
     "posthog_typecheck": 42.195523992000005,
     "posthog_lint": 9.555138181000018,
     "redis_build": 46.53502777099999,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 199.68367046500003,
+    "docker_cached": 50.424041990000006,
     "queue": 7.0,
     "apt_install": 19.648820436,
     "cache_restore": 9.780826091766357,
@@ -694,8 +742,14 @@
     "download": 597.0995413294487
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     354.11304395300004,
+     424.84936689200015
+    ],
+    "ci_cost": [
+     0.056,
+     0.064
+    ],
     "zod_test": [
      38.64970421200002,
      68.03603748700004
@@ -712,8 +766,14 @@
      37.099682371,
      51.90077869200002
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     196.490653555,
+     206.12794349699993
+    ],
+    "docker_cached": [
+     49.749726172,
+     53.121759415000014
+    ],
     "queue": [
      7.0,
      7.0
@@ -795,14 +855,14 @@
    ],
    "network": "AS396982 Google LLC",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 278.123393471,
+    "ci_cost": 0.027899999999999998,
     "zod_test": 50.51697363699998,
     "posthog_typecheck": 29.07588374400001,
     "posthog_lint": 7.46339907899997,
     "redis_build": 38.31861974099999,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 126.60660261199999,
+    "docker_cached": 26.129026405999998,
     "queue": 49.0,
     "apt_install": 19.712852534999996,
     "cache_restore": 8.780452251434326,
@@ -818,8 +878,14 @@
     "download": 602.7893424604321
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     276.76342687399995,
+     278.393211471
+    ],
+    "ci_cost": [
+     0.027899999999999998,
+     0.028
+    ],
     "zod_test": [
      49.56205045399997,
      51.948781602
@@ -836,8 +902,14 @@
      37.402987924,
      38.85249761100002
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     123.58047224900001,
+     129.014821714
+    ],
+    "docker_cached": [
+     25.457257986000002,
+     26.892497958
+    ],
     "queue": [
      48.0,
      49.0
@@ -919,14 +991,14 @@
    ],
    "network": "AS14618 Amazon.com, Inc.",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 247.19545933899997,
+    "ci_cost": 0.00874,
     "zod_test": 39.81536288800001,
     "posthog_typecheck": 20.415488248000003,
     "posthog_lint": 5.526278779999956,
     "redis_build": 32.53399869399999,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 118.332082499,
+    "docker_cached": 26.620605778999998,
     "queue": 15.0,
     "apt_install": 4.8538245710000005,
     "cache_restore": 1.6467368602752686,
@@ -942,8 +1014,14 @@
     "download": 624.1480472776898
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     234.97434527999997,
+     260.81730251100004
+    ],
+    "ci_cost": [
+     0.008581666666666666,
+     0.00893
+    ],
     "zod_test": [
      35.95260838899998,
      39.97678264300001
@@ -960,8 +1038,14 @@
      31.17924779500001,
      32.62862048300002
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     116.80541730300001,
+     119.308952171
+    ],
+    "docker_cached": [
+     25.478927347000003,
+     45.450413446
+    ],
     "queue": [
      15.0,
      15.0
@@ -1043,14 +1127,14 @@
    ],
    "network": "AS28753 Leaseweb Deutschland GmbH",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 717.492427761,
+    "ci_cost": 0.0325,
     "zod_test": 122.11215871100006,
     "posthog_typecheck": 66.08590467300002,
     "posthog_lint": 16.618577016000074,
     "redis_build": 77.146209785,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 358.740004207,
+    "docker_cached": 78.381019482,
     "queue": 55.0,
     "apt_install": 33.937908246,
     "cache_restore": 17.153369426727295,
@@ -1066,8 +1150,14 @@
     "download": 189.89236549422975
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     700.372227703,
+     732.6193049520002
+    ],
+    "ci_cost": [
+     0.0325,
+     0.035
+    ],
     "zod_test": [
      116.31206334500007,
      124.12767904900005
@@ -1084,8 +1174,14 @@
      73.21417673000002,
      78.49150172999998
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     351.42310497299997,
+     369.125944844
+    ],
+    "docker_cached": [
+     70.732460175,
+     81.31234631000001
+    ],
     "queue": [
      22.0,
      57.0
@@ -1167,14 +1263,14 @@
    ],
    "network": "AS14618 Amazon.com, Inc.",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 252.52489252,
+    "ci_cost": 0.036000000000000004,
     "zod_test": 38.78781728000001,
     "posthog_typecheck": 22.810907172999976,
     "posthog_lint": 5.5198701180000285,
     "redis_build": 30.289400392999994,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 123.06206392400001,
+    "docker_cached": 32.89695273000001,
     "queue": 20.0,
     "apt_install": 15.820005801,
     "cache_restore": 3.6612701416015625,
@@ -1190,8 +1286,14 @@
     "download": 621.6240166885558
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     251.24512710199997,
+     253.28436749900007
+    ],
+    "ci_cost": [
+     0.030000000000000002,
+     0.036000000000000004
+    ],
     "zod_test": [
      38.46083543899999,
      39.663086631
@@ -1208,8 +1310,14 @@
      29.518571664999996,
      30.440740261000002
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     119.81194721899999,
+     124.39934734900001
+    ],
+    "docker_cached": [
+     32.819662415999986,
+     33.19491322500001
+    ],
     "queue": [
      19.0,
      20.0
@@ -2426,14 +2534,14 @@
    ],
    "network": "AS16509 Amazon.com, Inc.",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 283.16107856199994,
+    "ci_cost": 0.054,
     "zod_test": 39.40371132200005,
     "posthog_typecheck": 26.341840459999986,
     "posthog_lint": 5.917630457000001,
     "redis_build": 27.770658225000005,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 132.71234159,
+    "docker_cached": 52.901238166999995,
     "queue": 8.0,
     "apt_install": 6.637662773999999,
     "cache_restore": 21.18850612640381,
@@ -2449,8 +2557,14 @@
     "download": 505.96777300402954
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     280.293353774,
+     293.4539055100001
+    ],
+    "ci_cost": [
+     0.054,
+     0.054
+    ],
     "zod_test": [
      37.759074870000006,
      42.03445396500001
@@ -2467,8 +2581,14 @@
      27.381010548000006,
      27.879285547999984
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     132.53841459,
+     133.38002096000002
+    ],
+    "docker_cached": [
+     45.973839919999996,
+     53.781394444
+    ],
     "queue": [
      8.0,
      9.0
@@ -2550,14 +2670,14 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 231.870962829,
+    "ci_cost": 0.031200000000000002,
     "zod_test": 40.59107775899997,
     "posthog_typecheck": 22.95152161599998,
     "posthog_lint": 6.6834881079999775,
     "redis_build": 28.664593768000003,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 109.51432325500001,
+    "docker_cached": 22.462132731,
     "queue": 8.0,
     "apt_install": 2.9863939879999997,
     "cache_restore": 1.5873303413391113,
@@ -2573,8 +2693,14 @@
     "download": 548.4044074777458
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     229.60547462599993,
+     235.201315737
+    ],
+    "ci_cost": [
+     0.0308,
+     0.0316
+    ],
     "zod_test": [
      36.20631629400003,
      43.06559131800003
@@ -2591,8 +2717,14 @@
      25.497182621999997,
      35.00813110499999
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     109.23258376300001,
+     111.561895789
+    ],
+    "docker_cached": [
+     22.25527835,
+     22.808195357
+    ],
     "queue": [
      7.0,
      9.0
@@ -2674,14 +2806,14 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 217.16428182000004,
+    "ci_cost": 0.0219,
     "zod_test": 32.666988023000016,
     "posthog_typecheck": 20.58952723600001,
     "posthog_lint": 5.072721659000024,
     "redis_build": 23.965796370999982,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 110.323167434,
+    "docker_cached": 22.776800172999998,
     "queue": 7.0,
     "apt_install": 3.023497434000001,
     "cache_restore": 1.6218996047973633,
@@ -2697,8 +2829,14 @@
     "download": 569.7286005800004
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     212.20829620899994,
+     228.75299784899997
+    ],
+    "ci_cost": [
+     0.0214,
+     0.0229
+    ],
     "zod_test": [
      31.21634788199998,
      43.31061352099999
@@ -2715,8 +2853,14 @@
      23.896733067000014,
      27.583695173000024
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     109.095837365,
+     110.978213926
+    ],
+    "docker_cached": [
+     22.443316214,
+     23.127765812999996
+    ],
     "queue": [
      7.0,
      7.0
@@ -2798,14 +2942,14 @@
    ],
    "network": "AS26863 Gameserverkings",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 517.8420712215,
+    "ci_cost": 0.051949999999999996,
     "zod_test": 37.750924032,
     "posthog_typecheck": 33.99289928100001,
     "posthog_lint": 5.552945631,
     "redis_build": 27.457222304,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 133.026661257,
+    "docker_cached": 137.741035219,
     "queue": 13.0,
     "apt_install": 6.711232437,
     "cache_restore": 12.691153526306152,
@@ -2821,8 +2965,14 @@
     "download": 80.99132061714022
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     375.54990626999995,
+     660.1342361730001
+    ],
+    "ci_cost": [
+     0.0377,
+     0.0662
+    ],
     "zod_test": [
      35.401002456000015,
      40.100845607999986
@@ -2839,8 +2989,14 @@
      27.253162477000018,
      27.753192869999992
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     130.865833375,
+     135.448250218
+    ],
+    "docker_cached": [
+     135.806245342,
+     427.068392953
+    ],
     "queue": [
      13.0,
      13.0
@@ -2928,7 +3084,7 @@
     "posthog_typecheck": 28.407326547999986,
     "posthog_lint": 7.784808497000029,
     "redis_build": 41.072385537,
-    "docker_build": null,
+    "docker_build": 154.243690786,
     "docker_cached": null,
     "queue": 25.0,
     "apt_install": 11.624241427000001,
@@ -2963,7 +3119,10 @@
      40.240144633,
      43.966643694
     ],
-    "docker_build": null,
+    "docker_build": [
+     139.74113602,
+     154.405167917
+    ],
     "docker_cached": null,
     "queue": [
      24.0,
@@ -3046,14 +3205,14 @@
    ],
    "network": "AS20454 SECURED SERVERS LLC",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 240.10946595499996,
+    "ci_cost": 0.048,
     "zod_test": 36.39507576200003,
     "posthog_typecheck": 20.667396149999973,
     "posthog_lint": 5.633703281999971,
     "redis_build": 29.310389834999995,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 126.08196664500001,
+    "docker_cached": 24.724550027,
     "queue": 9.0,
     "apt_install": 18.706986085999997,
     "cache_restore": 2.502983331680298,
@@ -3069,8 +3228,14 @@
     "download": 730.2053909090877
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     236.998063315,
+     261.126238968
+    ],
+    "ci_cost": [
+     0.048,
+     0.048
+    ],
     "zod_test": [
      35.25308433199996,
      40.842589917
@@ -3087,8 +3252,14 @@
      28.483216193000004,
      37.70252242000001
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     121.151144858,
+     127.67669899100001
+    ],
+    "docker_cached": [
+     22.931251818,
+     28.313670606000002
+    ],
     "queue": [
      9.0,
      10.0
@@ -3170,14 +3341,14 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 295.35708654700005,
+    "ci_cost": 0.017325,
     "zod_test": 43.33505987799998,
     "posthog_typecheck": 27.164802979,
     "posthog_lint": 6.577718925999989,
     "redis_build": 29.469551659000047,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 164.63612402899997,
+    "docker_cached": 36.550874616000016,
     "queue": 9.0,
     "apt_install": 5.275887858999994,
     "cache_restore": 3.6200597286224365,
@@ -3193,8 +3364,14 @@
     "download": 403.50368267945925
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     284.32392431999995,
+     307.80300948600006
+    ],
+    "ci_cost": [
+     0.016683333333333335,
+     0.018025000000000003
+    ],
     "zod_test": [
      38.69988628500005,
      43.703236686000025
@@ -3211,8 +3388,14 @@
      24.49935942100001,
      29.927705638999953
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     146.20706230000002,
+     167.244139325
+    ],
+    "docker_cached": [
+     30.434207260000008,
+     38.96622901499995
+    ],
     "queue": [
      7.0,
      9.0
@@ -3430,14 +3613,14 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": 459.774682365,
-    "ci_cost": 0.010266641,
+    "ci_job": 351.613894491,
+    "ci_cost": 0.007866647,
     "zod_test": 63.222429051000006,
     "posthog_typecheck": 31.462810617000002,
     "posthog_lint": 9.572554318999977,
     "redis_build": 41.256274932999986,
-    "docker_build": 250.291822207,
-    "docker_cached": 65.333229931,
+    "docker_build": 167.796347829,
+    "docker_cached": 35.756004723000004,
     "queue": 12.0,
     "apt_install": 3.9393858810000033,
     "cache_restore": 5.142891883850098,
@@ -3454,12 +3637,12 @@
    },
    "ranges": {
     "ci_job": [
-     362.49746190099995,
-     505.8639836380001
+     343.85093558299997,
+     391.5162314910001
     ],
     "ci_cost": [
-     0.008111090833333333,
-     0.0112666385
+     0.0076666475,
+     0.0087333115
     ],
     "zod_test": [
      60.847416915,
@@ -3478,12 +3661,12 @@
      41.652646136000016
     ],
     "docker_build": [
-     185.146317386,
-     253.90084620100004
+     150.25102970100002,
+     187.62907225400002
     ],
     "docker_cached": [
-     37.242221697,
-     83.831982923
+     31.904957526999997,
+     61.253941972
     ],
     "queue": [
      12.0,
@@ -3566,14 +3749,14 @@
    ],
    "network": "AS212027 PebbleHost Ltd",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 306.008171929,
+    "ci_cost": 0.020533333333333334,
     "zod_test": 36.28015176300005,
     "posthog_typecheck": 18.431539130999994,
     "posthog_lint": 5.485163876999991,
     "redis_build": 24.292459898000004,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 197.851136852,
+    "docker_cached": 23.420079528000002,
     "queue": 9.0,
     "apt_install": 6.9288229349999995,
     "cache_restore": 3.5273537635803223,
@@ -3589,8 +3772,14 @@
     "download": 373.18953423030933
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     249.01259981900003,
+     306.763287034
+    ],
+    "ci_cost": [
+     0.016733333333333333,
+     0.020533333333333334
+    ],
     "zod_test": [
      33.55229782500001,
      36.304696423999985
@@ -3607,8 +3796,14 @@
      23.23044077899999,
      24.542833107999996
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     146.373767363,
+     199.035058435
+    ],
+    "docker_cached": [
+     21.690054826,
+     24.394130673
+    ],
     "queue": [
      9.0,
      10.0
@@ -3814,14 +4009,14 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 233.24390852200017,
+    "ci_cost": 0.007833333333333335,
     "zod_test": 35.902715339,
     "posthog_typecheck": 21.370383220000008,
     "posthog_lint": 6.091527288000009,
     "redis_build": 29.29527564899999,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 114.04998141899999,
+    "docker_cached": 26.359479219,
     "queue": 10.0,
     "apt_install": 2.841651216999992,
     "cache_restore": 3.3374576568603516,
@@ -3837,8 +4032,14 @@
     "download": 99.01220826154282
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     227.413693507,
+     233.67661295800002
+    ],
+    "ci_cost": [
+     0.007633333333333334,
+     0.007866666666666668
+    ],
     "zod_test": [
      35.87688337700001,
      36.11788647000003
@@ -3855,8 +4056,14 @@
      29.271192043000042,
      29.51316197699998
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     113.094364575,
+     115.093683134
+    ],
+    "docker_cached": [
+     20.703810592,
+     27.418955936999993
+    ],
     "queue": [
      9.0,
      15.0
@@ -3938,14 +4145,14 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 198.70250014100003,
+    "ci_cost": 0.013333333333333334,
     "zod_test": 28.73104856499998,
     "posthog_typecheck": 15.175659153000026,
     "posthog_lint": 4.432989673000037,
     "redis_build": 21.519678604999996,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 103.86931984900002,
+    "docker_cached": 24.824683042999993,
     "queue": 10.0,
     "apt_install": 2.764206528999999,
     "cache_restore": 3.15208101272583,
@@ -3961,8 +4168,14 @@
     "download": 100.07468144155618
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     198.43816789700014,
+     200.8367624280001
+    ],
+    "ci_cost": [
+     0.013333333333333334,
+     0.013466666666666667
+    ],
     "zod_test": [
      28.71191072099998,
      28.946121247000008
@@ -3979,8 +4192,14 @@
      21.433844116000046,
      21.613185618000017
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     102.677629318,
+     104.01256909300002
+    ],
+    "docker_cached": [
+     24.588714891,
+     26.26942956500001
+    ],
     "queue": [
      9.0,
      12.0
@@ -4062,14 +4281,14 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 236.39847423299997,
+    "ci_cost": 0.003966666666666667,
     "zod_test": 34.345387243999994,
     "posthog_typecheck": 24.920429237000008,
     "posthog_lint": 6.251655625999973,
     "redis_build": 30.373899498000014,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 112.001501571,
+    "docker_cached": 28.671639437000003,
     "queue": 15.0,
     "apt_install": 2.796569981000001,
     "cache_restore": 3.634093761444092,
@@ -4085,8 +4304,14 @@
     "download": 82.70034088881366
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     233.79870522799996,
+     238.46228109899997
+    ],
+    "ci_cost": [
+     0.003916666666666667,
+     0.004
+    ],
     "zod_test": [
      34.190606713999955,
      34.49061920099996
@@ -4103,8 +4328,14 @@
      30.342042743000007,
      30.427795738000015
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     109.22443580400001,
+     113.607275061
+    ],
+    "docker_cached": [
+     28.580211163,
+     29.062657225
+    ],
     "queue": [
      10.0,
      16.0
@@ -4186,14 +4417,14 @@
    ],
    "network": "AS14618 Amazon.com, Inc.",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 313.220600759,
+    "ci_cost": 0.063,
     "zod_test": 39.437410131000036,
     "posthog_typecheck": 23.613145239000005,
     "posthog_lint": 5.954948186000024,
     "redis_build": 29.52923444800001,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 177.271469318,
+    "docker_cached": 36.770008612,
     "queue": 3.0,
     "apt_install": 3.645400444999998,
     "cache_restore": 1.9826998710632324,
@@ -4209,8 +4440,14 @@
     "download": 568.8846182391917
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     268.59754552300006,
+     314.25513949699996
+    ],
+    "ci_cost": [
+     0.054200000000000005,
+     0.063
+    ],
     "zod_test": [
      38.60337540799998,
      39.727894709
@@ -4227,8 +4464,14 @@
      27.95338708700001,
      30.31526237700001
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     135.346333366,
+     178.6158685
+    ],
+    "docker_cached": [
+     36.00745961,
+     36.892463492000005
+    ],
     "queue": [
      3.0,
      4.0
@@ -4312,14 +4555,14 @@
    ],
    "network": "AS14618 Amazon.com, Inc.",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 465.6323736799999,
+    "ci_cost": 0.12000000000000001,
     "zod_test": 66.44863228500003,
     "posthog_typecheck": 43.112979153000026,
     "posthog_lint": 12.93034111899999,
     "redis_build": 57.96697598200001,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 223.30880901800003,
+    "docker_cached": 60.635913351,
     "queue": 4.0,
     "apt_install": 13.911914604000003,
     "cache_restore": 5.07944393157959,
@@ -4335,8 +4578,14 @@
     "download": 556.0361576857263
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     430.95988885500003,
+     488.649528153
+    ],
+    "ci_cost": [
+     0.10800000000000001,
+     0.12000000000000001
+    ],
     "zod_test": [
      57.80849694699998,
      74.33594321999999
@@ -4353,8 +4602,14 @@
      57.370873176999964,
      69.70793450399998
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     188.127324597,
+     261.52200321500004
+    ],
+    "docker_cached": [
+     42.72408480299998,
+     62.37363571899999
+    ],
     "queue": [
      4.0,
      5.0
@@ -4436,14 +4691,14 @@
    ],
    "network": "AS6939 Hurricane Electric LLC",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 233.214733949,
+    "ci_cost": 0.0273,
     "zod_test": 32.74440786599996,
     "posthog_typecheck": 17.615825793,
     "posthog_lint": 5.106503306999997,
     "redis_build": 23.924419379,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 109.318592602,
+    "docker_cached": 40.523788327,
     "queue": 9.0,
     "apt_install": 6.537983352000001,
     "cache_restore": 1.3924100399017334,
@@ -4459,8 +4714,14 @@
     "download": 74.61497116407938
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     222.570379093,
+     239.75095781099995
+    ],
+    "ci_cost": [
+     0.02625,
+     0.028233333333333333
+    ],
     "zod_test": [
      29.940889692000013,
      33.74581132700001
@@ -4477,8 +4738,14 @@
      23.35295708299998,
      24.499540741999994
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     108.014149108,
+     124.90263331599999
+    ],
+    "docker_cached": [
+     27.344320769,
+     49.201679958
+    ],
     "queue": [
      7.0,
      10.0
@@ -4560,14 +4827,14 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 352.01998851199994,
+    "ci_cost": 0.003186,
     "zod_test": 55.03003770599997,
     "posthog_typecheck": 38.322006681999994,
     "posthog_lint": 8.018779660999996,
     "redis_build": 37.577016902,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 179.79539516800003,
+    "docker_cached": 36.348374684,
     "queue": 9.0,
     "apt_install": 11.033577893,
     "cache_restore": 4.967521905899048,
@@ -4583,8 +4850,14 @@
     "download": 56.73224608690882
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     337.041448093,
+     361.31086286000004
+    ],
+    "ci_cost": [
+     0.003051,
+     0.003258
+    ],
     "zod_test": [
      53.738548627,
      59.27449309100001
@@ -4601,8 +4874,14 @@
      35.04174977599999,
      37.966669284000005
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     161.666076771,
+     183.95661172299998
+    ],
+    "docker_cached": [
+     33.04741930400001,
+     37.983837344
+    ],
     "queue": [
      9.0,
      9.0
@@ -4684,14 +4963,14 @@
    ],
    "network": "AS29066 velia.net Internetdienste GmbH",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 392.3429256249999,
+    "ci_cost": 0.00373275,
     "zod_test": 53.79623706299998,
     "posthog_typecheck": 32.890701570999965,
     "posthog_lint": 8.20689975299996,
     "redis_build": 37.007589876,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 197.53585063999998,
+    "docker_cached": 84.217428273,
     "queue": 12.0,
     "apt_install": 8.695033605000006,
     "cache_restore": 19.079464197158813,
@@ -4707,8 +4986,14 @@
     "download": 315.57294789012786
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     377.22234890399994,
+     410.09442304799995
+    ],
+    "ci_cost": [
+     0.00358155,
+     0.0038839499999999997
+    ],
     "zod_test": [
      50.501135379999994,
      65.53327215600001
@@ -4725,8 +5010,14 @@
      33.38921708199999,
      37.41740015300002
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     164.077223719,
+     199.31955476
+    ],
+    "docker_cached": [
+     51.065478289000005,
+     84.75424366600001
+    ],
     "queue": [
      12.0,
      23.0
@@ -4808,14 +5099,14 @@
    ],
    "network": "AS24940 Hetzner Online GmbH",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 279.297897844,
+    "ci_cost": 0.011199999999999998,
     "zod_test": 33.94641914699997,
     "posthog_typecheck": 19.377247401999966,
     "posthog_lint": 5.399786952999989,
     "redis_build": 23.78291337799999,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 138.256034502,
+    "docker_cached": 42.932468197999995,
     "queue": 7.0,
     "apt_install": 3.049236637,
     "cache_restore": 3.0633771419525146,
@@ -4831,8 +5122,14 @@
     "download": 106.10579098019136
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     250.06030028599994,
+     287.36461292599995
+    ],
+    "ci_cost": [
+     0.010039999999999999,
+     0.011559999999999999
+    ],
     "zod_test": [
      33.70531074999997,
      35.433368417999986
@@ -4849,8 +5146,14 @@
      23.17150169499999,
      25.02314428400001
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     137.917380621,
+     154.70599187300002
+    ],
+    "docker_cached": [
+     28.396321879000002,
+     65.97551807299999
+    ],
     "queue": [
      7.0,
      7.0
@@ -4932,14 +5235,14 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 255.53731201300005,
+    "ci_cost": 0.02056,
     "zod_test": 34.502083098000014,
     "posthog_typecheck": 25.09010619900002,
     "posthog_lint": 5.5129790759999935,
     "redis_build": 27.62023301299999,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 125.087476753,
+    "docker_cached": 28.724633913999998,
     "queue": 7.0,
     "apt_install": 3.742765981999998,
     "cache_restore": 2.8903746604919434,
@@ -4955,8 +5258,14 @@
     "download": 87.61843028186169
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     239.12304294700002,
+     273.79496048
+    ],
+    "ci_cost": [
+     0.0192,
+     0.022
+    ],
     "zod_test": [
      33.46830636300001,
      41.51522671499998
@@ -4973,8 +5282,14 @@
      25.617584042000004,
      29.914455653000005
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     124.73329368399999,
+     146.172895555
+    ],
+    "docker_cached": [
+     27.883519921999998,
+     34.631900274
+    ],
     "queue": [
      6.0,
      7.0
@@ -5056,14 +5371,14 @@
    ],
    "network": "AS14618 Amazon.com, Inc.",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 524.8521825019999,
+    "ci_cost": 0.05500000000000001,
     "zod_test": 75.29414948600004,
     "posthog_typecheck": 50.44303605099998,
     "posthog_lint": 13.787180216999957,
     "redis_build": 85.07521048500001,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 241.329069125999,
+    "docker_cached": 62.548889649,
     "queue": 48.0,
     "apt_install": 44.175851171999994,
     "cache_restore": 5.609116315841675,
@@ -5079,8 +5394,14 @@
     "download": 564.3591898896315
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     516.8020330409988,
+     531.171337889
+    ],
+    "ci_cost": [
+     0.05,
+     0.05500000000000001
+    ],
     "zod_test": [
      75.07736873699997,
      78.80477232599998
@@ -5097,8 +5418,14 @@
      70.63421357799999,
      86.42413938000001
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     233.31169867500003,
+     243.43000604199997
+    ],
+    "docker_cached": [
+     61.865304341999945,
+     63.981963931
+    ],
     "queue": [
      21.0,
      48.0
@@ -5180,14 +5507,14 @@
    ],
    "network": "AS19538 Luxor",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 215.864745634,
+    "ci_cost": 0.028933333333333332,
     "zod_test": 32.809735674999985,
     "posthog_typecheck": 18.151409290000004,
     "posthog_lint": 4.954855335000019,
     "redis_build": 22.817752710000008,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 113.568772652,
+    "docker_cached": 21.585100119999996,
     "queue": 8.0,
     "apt_install": 3.026075142,
     "cache_restore": 1.5503406524658203,
@@ -5203,8 +5530,14 @@
     "download": 629.4979691501594
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     212.27627268900002,
+     218.12215667900003
+    ],
+    "ci_cost": [
+     0.028533333333333334,
+     0.029333333333333333
+    ],
     "zod_test": [
      32.56450374399998,
      32.813658928999985
@@ -5221,8 +5554,14 @@
      22.734425673000004,
      22.843136781999988
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     113.122273115,
+     118.023786725
+    ],
+    "docker_cached": [
+     21.459723727,
+     21.617279557000003
+    ],
     "queue": [
      7.0,
      8.0
@@ -5304,14 +5643,14 @@
    ],
    "network": "AS396982 Google LLC",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 321.008442373,
+    "ci_cost": 0.056,
     "zod_test": 47.824230562000025,
     "posthog_typecheck": 30.819420652999952,
     "posthog_lint": 8.454056417000004,
     "redis_build": 41.371166474999995,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 148.2590970870001,
+    "docker_cached": 43.929244442,
     "queue": 48.0,
     "apt_install": 15.200216064000003,
     "cache_restore": 11.432610750198364,
@@ -5327,8 +5666,14 @@
     "download": 620.7306229226338
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     319.68501821600006,
+     321.99276278
+    ],
+    "ci_cost": [
+     0.056,
+     0.056
+    ],
     "zod_test": [
      47.223576175999995,
      48.106850049
@@ -5345,8 +5690,14 @@
      40.69815485700002,
      41.63340263799998
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     148.15099005599996,
+     149.80065950699998
+    ],
+    "docker_cached": [
+     43.55734923199998,
+     44.349133061999964
+    ],
     "queue": [
      45.0,
      51.0
@@ -5426,14 +5777,14 @@
    ],
    "network": "AS401483 Namespace Labs",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 216.44324430600003,
+    "ci_cost": 0.02,
     "zod_test": 35.479390303,
     "posthog_typecheck": 19.443488290000005,
     "posthog_lint": 5.2045056249999675,
     "redis_build": 24.570966650999992,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 103.745371751,
+    "docker_cached": 28.530460492000003,
     "queue": 7.0,
     "apt_install": 179.492024461,
     "cache_restore": 4.644761085510254,
@@ -5449,8 +5800,14 @@
     "download": 612.1825326757408
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     216.033209687,
+     235.40112132699997
+    ],
+    "ci_cost": [
+     0.02,
+     0.02
+    ],
     "zod_test": [
      35.28650008200003,
      40.44246259099998
@@ -5467,8 +5824,14 @@
      24.460629197000003,
      28.264862162999975
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     103.73990430799999,
+     103.849813522
+    ],
+    "docker_cached": [
+     27.788272971000005,
+     29.755448746000003
+    ],
     "queue": [
      7.0,
      7.0
@@ -5523,14 +5886,14 @@
    ],
    "network": "AS24940 Hetzner Online GmbH",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 565.688943402,
+    "ci_cost": 0.013124916000000002,
     "zod_test": 72.11603281599997,
     "posthog_typecheck": 51.796483489000025,
     "posthog_lint": 11.19545771899999,
     "redis_build": 65.33501589099998,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 290.795750663,
+    "docker_cached": 82.023615167,
     "queue": 17.0,
     "apt_install": 12.838589275000004,
     "cache_restore": 20.219693422317505,
@@ -5546,8 +5909,14 @@
     "download": 496.302284690695
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     522.7618855630001,
+     595.490416869
+    ],
+    "ci_cost": [
+     0.0121527,
+     0.013819356000000001
+    ],
     "zod_test": [
      48.69713472899997,
      80.42616283899997
@@ -5564,8 +5933,14 @@
      41.68382738500003,
      77.344270978
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     282.247461332,
+     292.29377602299996
+    ],
+    "docker_cached": [
+     78.899227025,
+     89.225073632
+    ],
     "queue": [
      14.0,
      31.0
@@ -5647,14 +6022,14 @@
    ],
    "network": "AS57063 GPU Computing OU",
    "medians": {
-    "ci_job": null,
+    "ci_job": 499.35835338799995,
     "ci_cost": null,
     "zod_test": 47.685269647999974,
     "posthog_typecheck": 24.577021328,
     "posthog_lint": 5.601907916999949,
     "redis_build": 28.325926503999995,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 301.30154992999996,
+    "docker_cached": 86.521235502,
     "queue": 16.0,
     "apt_install": 29.184243052,
     "cache_restore": 31.317323923110962,
@@ -5670,7 +6045,10 @@
     "download": 584.5137787830535
    },
    "ranges": {
-    "ci_job": null,
+    "ci_job": [
+     489.203681805,
+     529.7977186840001
+    ],
     "ci_cost": null,
     "zod_test": [
      47.65980851300003,
@@ -5688,8 +6066,14 @@
      27.582356196999996,
      28.583490923
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     300.12990541100004,
+     331.283104655
+    ],
+    "docker_cached": [
+     82.62608657800001,
+     91.96208864799999
+    ],
     "queue": [
      12.0,
      16.0
@@ -5771,14 +6155,14 @@
    ],
    "network": "AS13335 Cloudflare, Inc.",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 704.9260412689999,
+    "ci_cost": 0.0706,
     "zod_test": 74.57411076500011,
     "posthog_typecheck": 47.10524580200013,
     "posthog_lint": 12.002479463999862,
     "redis_build": 48.29573143099992,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 437.18361867499993,
+    "docker_cached": 85.76485513199998,
     "queue": 2243.0,
     "apt_install": 9.002847744000064,
     "cache_restore": 11.940495491027832,
@@ -5794,8 +6178,14 @@
     "download": 442.34759788810356
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     581.3264273429998,
+     828.1559040039997
+    ],
+    "ci_cost": [
+     0.058300000000000005,
+     0.083
+    ],
     "zod_test": [
      67.02417608399992,
      88.68744598199987
@@ -5812,8 +6202,14 @@
      42.97006599699989,
      55.017108044
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     306.434162819,
+     552.025935767
+    ],
+    "docker_cached": [
+     65.22249511299998,
+     110.44751023600003
+    ],
     "queue": [
      1282.0,
      3144.0
@@ -5895,14 +6291,14 @@
    ],
    "network": "AS14618 Amazon.com, Inc.",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 212.46416268299998,
+    "ci_cost": 0.011250000000000001,
     "zod_test": 32.31859071299999,
     "posthog_typecheck": 19.59914513299998,
     "posthog_lint": 4.846285588999962,
     "redis_build": 26.468123676000005,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 105.820821593,
+    "docker_cached": 22.305119326,
     "queue": 19.0,
     "apt_install": 5.086632937999999,
     "cache_restore": 1.3249859809875488,
@@ -5918,8 +6314,14 @@
     "download": 628.7085667592308
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     211.16659751099996,
+     232.16761678199998
+    ],
+    "ci_cost": [
+     0.011205,
+     0.012195000000000001
+    ],
     "zod_test": [
      32.127102194,
      32.725661015999975
@@ -5936,8 +6338,14 @@
      26.36366658999998,
      26.605106207000006
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     104.77660250599999,
+     127.147447606
+    ],
+    "docker_cached": [
+     22.140086723,
+     23.746081244
+    ],
     "queue": [
      17.0,
      19.0
@@ -6020,14 +6428,14 @@
    ],
    "network": "AS398465 Rackdog, LLC",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 310.114742558,
+    "ci_cost": 0.041466666666666666,
     "zod_test": 31.386628315999985,
     "posthog_typecheck": 22.898182093999992,
     "posthog_lint": 4.815686748000019,
     "redis_build": 22.503946143000007,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 170.487784458,
+    "docker_cached": 50.384525461,
     "queue": 9.0,
     "apt_install": 10.130935537,
     "cache_restore": 9.921515226364136,
@@ -6043,8 +6451,14 @@
     "download": 626.346533086694
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     282.26656661100003,
+     310.803601241
+    ],
+    "ci_cost": [
+     0.03786666666666667,
+     0.0416
+    ],
     "zod_test": [
      30.668726290999984,
      41.25909179600001
@@ -6061,8 +6475,14 @@
      21.460485673999983,
      28.86021890699999
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     152.476639853,
+     179.88713629
+    ],
+    "docker_cached": [
+     37.416578842999996,
+     51.009127203000006
+    ],
     "queue": [
      8.0,
      11.0
@@ -6144,14 +6564,14 @@
    ],
    "network": "AS16276 OVH SAS",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 229.4753529670001,
+    "ci_cost": 0.01848,
     "zod_test": 37.30248162800001,
     "posthog_typecheck": 18.705052525000042,
     "posthog_lint": 5.19173485500005,
     "redis_build": 24.28344991000006,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 116.22589540599995,
+    "docker_cached": 27.663173040000004,
     "queue": 11.0,
     "apt_install": 2.594810439000014,
     "cache_restore": 1.5816774368286133,
@@ -6167,8 +6587,14 @@
     "download": 109.50167679408513
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     218.338770656,
+     238.02124717700013
+    ],
+    "ci_cost": [
+     0.017599999999999998,
+     0.0192
+    ],
     "zod_test": [
      33.95884661900004,
      41.065657391
@@ -6185,8 +6611,14 @@
      23.47914473600008,
      26.25720614400001
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     110.722700436,
+     118.79064611000001
+    ],
+    "docker_cached": [
+     27.454931419999994,
+     28.01095015200002
+    ],
     "queue": [
      10.0,
      11.0
@@ -6268,14 +6700,14 @@
    ],
    "network": "AS61272 UAB Bacloud",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 326.8034809689999,
+    "ci_cost": 0.024,
     "zod_test": 43.459053536,
     "posthog_typecheck": 26.38035948600003,
     "posthog_lint": 6.972574964000017,
     "redis_build": 33.843421905000014,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 168.22727899400002,
+    "docker_cached": 38.191570125,
     "queue": 11.0,
     "apt_install": 9.696953362000002,
     "cache_restore": 24.663940906524658,
@@ -6291,8 +6723,14 @@
     "download": 686.7750429688202
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     282.1725493480001,
+     338.66661124000007
+    ],
+    "ci_cost": [
+     0.024,
+     0.028
+    ],
     "zod_test": [
      42.544727661000024,
      47.08103235300001
@@ -6309,8 +6747,14 @@
      33.509577928,
      34.94549960499998
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     135.69200047700002,
+     174.389755289
+    ],
+    "docker_cached": [
+     34.648716361,
+     61.03209220699999
+    ],
     "queue": [
      11.0,
      12.0
@@ -6392,14 +6836,14 @@
    ],
    "network": "AS398418 WarpBuild",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 272.59651283499994,
+    "ci_cost": 0.036000000000000004,
     "zod_test": 41.09635714299998,
     "posthog_typecheck": 22.80870614600002,
     "posthog_lint": 6.573927921999996,
     "redis_build": 26.22330237,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 141.203641458,
+    "docker_cached": 37.998999824,
     "queue": 9.0,
     "apt_install": 5.567414511000003,
     "cache_restore": 2.5842068195343018,
@@ -6433,7 +6877,10 @@
      26.065248688999986,
      49.84575456800002
     ],
-    "docker_build": null,
+    "docker_build": [
+     141.196154496,
+     146.189612817
+    ],
     "docker_cached": null,
     "queue": [
      8.0,
@@ -6516,14 +6963,14 @@
    ],
    "network": "AS398418 WarpBuild",
    "medians": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": 272.548675253,
+    "ci_cost": 0.048,
     "zod_test": 44.196625754999985,
     "posthog_typecheck": 22.109728211000004,
     "posthog_lint": 5.521669022000026,
     "redis_build": 25.857185992000012,
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": 146.883228996,
+    "docker_cached": 29.603501967,
     "queue": 10.0,
     "apt_install": 4.781484897999999,
     "cache_restore": 1.9080710411071777,
@@ -6539,8 +6986,14 @@
     "download": 643.0226343774473
    },
    "ranges": {
-    "ci_job": null,
-    "ci_cost": null,
+    "ci_job": [
+     269.54316284999993,
+     280.045996695
+    ],
+    "ci_cost": [
+     0.048,
+     0.048
+    ],
     "zod_test": [
      42.37784978899998,
      48.518984810999996
@@ -6557,8 +7010,14 @@
      25.553149130999998,
      38.564657116999996
     ],
-    "docker_build": null,
-    "docker_cached": null,
+    "docker_build": [
+     123.41244561899998,
+     154.971660418
+    ],
+    "docker_cached": [
+     27.689790708,
+     31.057782204
+    ],
     "queue": [
      7.0,
      10.0
@@ -6652,208 +7111,16 @@
  },
  "errors": [
   {
-   "label": "ubuntu-24.04",
+   "label": "warp-ubuntu-2404-x64-2x-xfast",
    "run_id": "52318962350",
    "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "ubuntu-24.04",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "ubuntu-24.04",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "luxor-ubuntu-medium-4c-8g",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "luxor-ubuntu-medium-4c-8g",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "luxor-ubuntu-medium-4c-8g",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "avrea-ubuntu-24.04-4-vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "avrea-ubuntu-24.04-4-vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "avrea-ubuntu-24.04-4-vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "avrea-ubuntu-24.04-4-vcpu-8gb",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "avrea-ubuntu-24.04-4-vcpu-8gb",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "avrea-ubuntu-24.04-4-vcpu-8gb",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "depot-ubuntu-24.04-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "depot-ubuntu-24.04-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "depot-ubuntu-24.04-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "warp-ubuntu-2404-x64-4x",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "warp-ubuntu-2404-x64-4x",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "warp-ubuntu-2404-x64-4x",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
+   "error": "the cached build didn't reuse the Elixir dependencies layer"
   },
   {
    "label": "warp-ubuntu-2404-x64-2x-xfast",
    "run_id": "52318962350",
    "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "warp-ubuntu-2404-x64-2x-xfast",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "warp-ubuntu-2404-x64-2x-xfast",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "checklane-4vcpu-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "checklane-4vcpu-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "checklane-4vcpu-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "groundbox-4vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "groundbox-4vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "groundbox-4vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "groundbox-4vcpu-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "groundbox-4vcpu-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c apk upgrade --no-cache\" did not complete successfully: exit code: 99"
-  },
-  {
-   "label": "groundbox-4vcpu-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "blacksmith-4vcpu-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "blacksmith-4vcpu-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "blacksmith-4vcpu-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "nscloud-ubuntu-24.04-amd64-4x8",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
+   "error": "the cached build didn't reuse the Elixir dependencies layer"
   },
   {
    "label": "nscloud-ubuntu-24.04-amd64-4x8",
@@ -6894,12 +7161,6 @@
   {
    "label": "nscloud-ubuntu-24.04-amd64-4x8",
    "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "nscloud-ubuntu-24.04-amd64-4x8",
-   "run_id": "52318962350",
    "benchmark": "apt_install",
    "error": "package install timed out after 300s"
   },
@@ -6934,208 +7195,22 @@
    "error": "[Errno 2] No such file or directory: 'fio'"
   },
   {
-   "label": "nscloud-ubuntu-24.04-amd64-4x8",
+   "label": "bitrise-runner-linux-x64",
    "run_id": "52318962350",
    "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "jog-4vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "jog-4vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "jog-4vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "jog-max-4vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "jog-max-4vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "jog-max-4vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "puzl-ubuntu-24.04",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "puzl-ubuntu-24.04",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "puzl-ubuntu-24.04",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "boat",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "boat",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "boat",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "homemade-small",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "homemade-small",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "homemade-small",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runcloud-standard-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runcloud-standard-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runcloud-standard-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "archil-ubuntu-24.04-4cpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "archil-ubuntu-24.04-4cpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "archil-ubuntu-24.04-4cpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
+   "error": "the cold build couldn't save its layers to the cache: docker buildx build exited 1: failed to build: failed to receive status: rpc error: code = Unavailable desc = error reading from server: EOF"
   },
   {
    "label": "bitrise-runner-linux-x64",
    "run_id": "52318962350",
    "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
+   "error": "the cold build couldn't save its layers to the cache: docker buildx build exited 1: failed to build: failed to receive status: rpc error: code = Unavailable desc = error reading from server: EOF"
   },
   {
    "label": "bitrise-runner-linux-x64",
    "run_id": "52318962350",
    "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "bitrise-runner-linux-x64",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "instabox-medium",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "instabox-medium",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "instabox-medium",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "starsling-ubuntu-24.04",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "starsling-ubuntu-24.04",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "starsling-ubuntu-24.04",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runloft-ubuntu-24.04-4cpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runloft-ubuntu-24.04-4cpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runloft-ubuntu-24.04-4cpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
+   "error": "the cold build couldn't save its layers to the cache: error writing layer blob: PUT http://172.17.0.1:8080/upload/\u2026"
   },
   {
    "label": "monkci-ubuntu-24.04-4",
@@ -7146,320 +7221,14 @@
   {
    "label": "monkci-ubuntu-24.04-4",
    "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "monkci-ubuntu-24.04-4",
-   "run_id": "52318962350",
    "benchmark": "cache",
    "error": "cache-hit='', restored 0 bytes"
-  },
-  {
-   "label": "monkci-ubuntu-24.04-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "monkci-ubuntu-24.04-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "latchkey-medium",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "latchkey-medium",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "latchkey-medium",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "tuist-linux-large",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "tuist-linux-large",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "tuist-linux-large",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "beam-4vcpu-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
   },
   {
    "label": "beam-4vcpu-ubuntu-2404",
    "run_id": "52318962350",
    "benchmark": "zod_test",
    "error": "nub install --frozen-lockfile exited 1: linker  isolated (.npmrc)"
-  },
-  {
-   "label": "beam-4vcpu-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "beam-4vcpu-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "ubuntu-24.04-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "the cold build job didn't finish"
-  },
-  {
-   "label": "ubuntu-24.04-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "ubuntu-24.04-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "avrea-ubuntu-24.04-arm-4-vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "avrea-ubuntu-24.04-arm-4-vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "avrea-ubuntu-24.04-arm-4-vcpu",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "blacksmith-4vcpu-ubuntu-2404-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "blacksmith-4vcpu-ubuntu-2404-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "blacksmith-4vcpu-ubuntu-2404-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "depot-ubuntu-24.04-arm-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "depot-ubuntu-24.04-arm-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "depot-ubuntu-24.04-arm-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "warp-ubuntu-2404-arm64-4x",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "warp-ubuntu-2404-arm64-4x",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "warp-ubuntu-2404-arm64-4x",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "flamewill-4vcpu-16gb-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "flamewill-4vcpu-16gb-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "flamewill-4vcpu-16gb-ubuntu-2404",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "the cold build job didn't finish"
-  },
-  {
-   "label": "ubicloud-standard-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "ubicloud-standard-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "ubicloud-standard-4",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "ubicloud-standard-4-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "ubicloud-standard-4-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "ubicloud-standard-4-arm",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runs-on/fleet=ubuntu-x64/env=bench",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runs-on/fleet=ubuntu-x64/env=bench",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runs-on/fleet=ubuntu-x64/env=bench",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runs-on/fleet=ubuntu-arm64/env=bench",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "runs-on/fleet=ubuntu-arm64/env=bench",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "the cold build job didn't finish"
-  },
-  {
-   "label": "runs-on/fleet=ubuntu-arm64/env=bench",
-   "run_id": "52318962350",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "coreload-fast-4core-4thread-16gb",
-   "run_id": "52391019254",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "coreload-fast-4core-4thread-16gb",
-   "run_id": "52391019254",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "coreload-fast-4core-4thread-16gb",
-   "run_id": "52391019254",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "coreload-fast-2core-4thread-8gb",
-   "run_id": "52391019254",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "coreload-fast-2core-4thread-8gb",
-   "run_id": "52391019254",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "coreload-fast-2core-4thread-8gb",
-   "run_id": "52391019254",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "coreload-lite-4vcpu-8gb",
-   "run_id": "52391019254",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "coreload-lite-4vcpu-8gb",
-   "run_id": "52391019254",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
-  },
-  {
-   "label": "coreload-lite-4vcpu-8gb",
-   "run_id": "52391019254",
-   "benchmark": "docker",
-   "error": "docker buildx build exited 1: failed to build: failed to solve: process \"/bin/sh -c npm run deploy --prefix ./tracker &&   mix assets.deploy &&   mix phx.digest priv/static &&   mix download_country_database &&   mix sentry.package_source_code\" did not complete successfully: exit code: 1"
   }
  ],
  "compliance": {
