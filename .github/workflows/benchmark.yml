@@ -40,7 +40,7 @@ concurrency:
 
 jobs:
   setup:
-    runs-on: ubuntu-24.04
+    runs-on: embody-2vcpu-ubuntu-2404
     timeout-minutes: 10
     outputs:
       github: ${{ steps.matrix.outputs.github }}
@@ -182,7 +182,7 @@ jobs:
     needs: setup
     if: ${{ fromJSON(needs.setup.outputs.buildkite).include[0] }}
     name: ${{ matrix.label }} (${{ matrix.rep }})
-    runs-on: ubuntu-24.04
+    runs-on: embody-2vcpu-ubuntu-2404
     timeout-minutes: 45
     strategy:
       fail-fast: false
@@ -205,7 +205,7 @@ jobs:
     needs: setup
     if: ${{ fromJSON(needs.setup.outputs.circleci).include[0] }}
     name: ${{ matrix.label }} (${{ matrix.rep }})
-    runs-on: ubuntu-24.04
+    runs-on: embody-2vcpu-ubuntu-2404
     timeout-minutes: 45
     strategy:
       fail-fast: false
@@ -248,7 +248,7 @@ jobs:
   watchdog:
     needs: setup
     if: ${{ needs.setup.outputs.any == 'true' }}
-    runs-on: ubuntu-24.04
+    runs-on: embody-2vcpu-ubuntu-2404
     timeout-minutes: 200
     permissions:
       actions: write
@@ -289,7 +289,7 @@ jobs:
     needs: [setup, bench, bench-buildkite, bench-circleci, docker]
     # Runs when the watchdog cancels the run, so the runners that finished are still published.
     if: ${{ always() && needs.setup.outputs.any == 'true' }}
-    runs-on: ubuntu-24.04
+    runs-on: embody-2vcpu-ubuntu-2404
     timeout-minutes: 30
     permissions:
       contents: write
