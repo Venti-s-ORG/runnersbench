@@ -1,0 +1,12 @@
+# Added by the Kane App. app.start and url were suggested from this repository's files: check them, then merge.
+version: 1
+access:
+  ask: [OWNER, MEMBER, COLLABORATOR]
+  run: [OWNER, MEMBER, COLLABORATOR]
+auto_continue: true
+heal: true
+parallel: 1
+app:
+  start: "python3 -m http.server 8080 --bind 127.0.0.1 --directory site"
+  url: http://127.0.0.1:8080
+  timeout_seconds: 300
