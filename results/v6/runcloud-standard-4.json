@@ -19,12 +19,12 @@
     },
     "github": {
       "repository": "lockyer-labs/runnersbench",
-      "run_id": "52318962350",
+      "run_id": "52535707908",
       "run_attempt": "1",
-      "sha": "977a45d8388d8ce08a0a8e2ac4f35b70536d5ea9"
+      "sha": "7b495d90bec070d913a518051e159360a7789ce7"
     },
-    "started_at": "2026-12-28T14:50:19.335449+00:00",
-    "finished_at": "2026-12-28T14:57:16.905457+00:00",
+    "started_at": "2026-12-29T13:58:02.180313+00:00",
+    "finished_at": "2026-12-29T14:04:15.720951+00:00",
     "system": {
       "cpu": {
         "model": "AMD EPYC",
@@ -103,7 +103,7 @@
       "disk": {
         "workdir": "/home/runner/actions-runner/_work/_temp",
         "total_bytes": 42286809088,
-        "free_bytes": 35678654464,
+        "free_bytes": 35678633984,
         "mount": "/dev/vda ext4   rw,relatime",
         "devices": [
           {
@@ -135,15 +135,15 @@
         "chassis_vendor": null
       },
       "network": {
-        "ip": "51.158.203.83",
-        "city": "Amsterdam",
-        "region": "North Holland",
-        "country": "NL",
-        "loc": "52.3740,4.8897",
+        "ip": "195.154.103.33",
+        "city": "Paris",
+        "region": "Île-de-France",
+        "country": "FR",
+        "loc": "48.8534,2.3488",
         "org": "AS12876 Scaleway SAS"
       },
       "runner": {
-        "name": "rcr-083b72cf53774392ac82",
+        "name": "rcr-28ebb949a8914f6b94cd",
         "environment": "self-hosted"
       },
       "tools": {
@@ -151,28 +151,28 @@
         "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "python": "3.12.16"
       },
-      "wall_seconds": 0.8323626869999998
+      "wall_seconds": 1.026933521999993
     },
     "benchmarks": {
       "apt_install": {
         "manager": "apt",
-        "update_seconds": 2.7908709940000023,
-        "seconds": 12.838589275000004,
-        "wall_seconds": 12.838595205000004
+        "update_seconds": 3.6024017310000005,
+        "seconds": 8.285701626999995,
+        "wall_seconds": 8.285707535
       },
       "cpu_single": {
         "threads": 1,
-        "events_per_second": 3719.83,
-        "wall_seconds": 15.010223786000012
+        "events_per_second": 3771.35,
+        "wall_seconds": 15.009829443000001
       },
       "cpu_multi": {
         "threads": 4,
-        "events_per_second": 14965.94,
-        "wall_seconds": 15.01373376299999,
+        "events_per_second": 14887.25,
+        "wall_seconds": 15.012292957,
         "cpu_accounting": {
-          "wall_seconds": 15.013946321999995,
-          "steal_pct": 0.0,
-          "cpu_per_wall": 3.991924156021371,
+          "wall_seconds": 15.012704795999994,
+          "steal_pct": 0.016655562958027982,
+          "cpu_per_wall": 3.996025620645263,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         }
@@ -180,46 +180,46 @@
       "memory": {
         "threads": 4,
         "buffer": "256M",
-        "mib_per_second": 49363.84,
-        "wall_seconds": 16.58081955099999
+        "mib_per_second": 39602.48,
+        "wall_seconds": 16.616969991000005
       },
       "disk": {
         "seq_write": {
-          "mb_per_second": 300.318285,
-          "iops": 285.344828,
-          "p99_latency_us": 463470.592,
+          "mb_per_second": 459.047598,
+          "iops": 436.720616,
+          "p99_latency_us": 278921.216,
           "direct": true
         },
         "seq_read": {
-          "mb_per_second": 1541.653468,
-          "iops": 1469.168722,
-          "p99_latency_us": 13697.024,
+          "mb_per_second": 1974.336985,
+          "iops": 1881.807879,
+          "p99_latency_us": 10158.08,
           "direct": true
         },
         "rand_read": {
-          "mb_per_second": 448.538622,
-          "iops": 109504.366376,
-          "p99_latency_us": 354.304,
+          "mb_per_second": 186.249633,
+          "iops": 45468.968735,
+          "p99_latency_us": 970.752,
           "direct": true
         },
         "rand_write": {
-          "mb_per_second": 266.429561,
-          "iops": 65044.151872,
-          "p99_latency_us": 561.152,
+          "mb_per_second": 133.705921,
+          "iops": 32640.984697,
+          "p99_latency_us": 16056.32,
           "direct": true
         },
-        "wall_seconds": 69.73532257400001
+        "wall_seconds": 69.60932885999999
       },
       "fsync": {
-        "writes_per_second": 2465.953405,
-        "sync_mean_us": 395.54565513700004,
-        "sync_p99_us": 610.304,
-        "wall_seconds": 10.31533152199998
+        "writes_per_second": 2559.144086,
+        "sync_mean_us": 381.029132531,
+        "sync_p99_us": 518.144,
+        "wall_seconds": 10.313498775999989
       },
       "download": {
-        "mb_per_second": 496.302284690695,
+        "mb_per_second": 585.2600766643079,
         "bytes": 1000000000,
-        "seconds": 2.014901060999989,
+        "seconds": 1.7086420889999943,
         "streams": 4,
         "requests": 20,
         "errors": [],
@@ -227,67 +227,68 @@
           "HIT, HIT": 20
         },
         "warmup": {
-          "mb_per_second": 440.30004919630886,
+          "mb_per_second": 232.14092684545187,
           "bytes": 1000000000,
           "requests": 20,
           "cache_status": {
-            "HIT, HIT": 20
+            "HIT, HIT": 18,
+            "HIT, MISS": 2
           }
         },
-        "wall_seconds": 4.286516455999987
+        "wall_seconds": 6.016752781000008
       },
       "compile_redis": {
         "version": "8.10.3",
         "jobs": 4,
-        "seconds": 65.33501589099998,
+        "seconds": 46.804575535,
         "github_download": {
-          "mb_per_second": 6.176743,
+          "mb_per_second": 10.991506,
           "bytes": 4780701,
-          "seconds": 0.773984,
-          "connect_seconds": 0.020793,
-          "ttfb_seconds": 0.415932
+          "seconds": 0.434945,
+          "connect_seconds": 0.028231,
+          "ttfb_seconds": 0.283852
         },
         "cpu_accounting": {
-          "wall_seconds": 65.33501622100002,
-          "steal_pct": 0.007647013841095052,
-          "cpu_per_wall": 2.6231002747484564,
+          "wall_seconds": 46.804575734999986,
+          "steal_pct": 0.005329638117571816,
+          "cpu_per_wall": 3.4566845753718924,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         },
-        "wall_seconds": 66.38295994200001
+        "wall_seconds": 47.55110693800003
       },
       "posthog_lint": {
-        "seconds": 11.19545771899999,
-        "ruff_check_seconds": 4.259692798999993,
-        "ruff_format_seconds": 3.235546247000002,
-        "oxlint_seconds": 3.700218672999995,
-        "setup_seconds": 16.85629246800005,
+        "seconds": 10.42734206199998,
+        "ruff_check_seconds": 4.0391777570000045,
+        "ruff_format_seconds": 3.163043683000012,
+        "oxlint_seconds": 3.225120621999963,
+        "setup_seconds": 14.94547721400005,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ruff": "0.15.22",
         "oxlint": "1.78.0",
-        "wall_seconds": 30.497371879000013
+        "wall_seconds": 27.949034408999978
       },
       "posthog_typecheck": {
-        "seconds": 45.849433927999996,
+        "seconds": 42.577038379999976,
         "diagnostics": 720,
-        "setup_seconds": 13.803800803000001,
+        "setup_seconds": 14.129313661000026,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ty": "0.0.82",
-        "wall_seconds": 62.297248312999955
+        "wall_seconds": 59.24403252899998
       },
       "zod_test": {
-        "seconds": 72.11603281599997,
+        "seconds": 64.11515473399999,
         "tests": 8323,
-        "setup_seconds": 34.79922027499998,
+        "setup_seconds": 25.98668281299996,
         "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
         "nub": "0.8.3",
         "node": "24.23.0",
-        "wall_seconds": 108.76285217399999
+        "wall_seconds": 91.88787319199997
       },
       "cache": {
         "size_mb": 1024,
-        "save_seconds": 7.794881343841553,
-        "restore_seconds": 17.687292098999023
+        "save_seconds": 15.675012350082397,
+        "restore_seconds": 18.44086217880249
       },
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
@@ -296,38 +297,24 @@
           "artifactcache.actions.githubusercontent.com",
           "results-receiver.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 0.8023373859999978,
-        "build_seconds": 292.29377602299996,
+        "fetch_seconds": 0.7825378579999978,
+        "build_seconds": 294.739803165,
         "unique_edit": true,
-        "cached_seconds": 78.899227025
+        "cached_seconds": 294.990247543
       }
     },
     "only": null,
     "cpu_accounting": {
-      "wall_seconds": 417.570012102,
-      "steal_pct": 0.008402756104002112,
-      "cpu_per_wall": 2.35176232138078,
+      "wall_seconds": 373.540638695,
+      "steal_pct": 0.007366137197653551,
+      "cpu_per_wall": 2.439351948916065,
       "nr_throttled": 0,
       "throttled_ms": 0.0
     },
     "timing": {
-      "queue_seconds": 31.0,
-      "job_seconds": 468.0
-    },
-    "updates": [
-      {
-        "benchmarks": [
-          "docker"
-        ],
-        "github": {
-          "repository": "lockyer-labs/runnersbench",
-          "run_id": "52394494254",
-          "run_attempt": "1",
-          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
-        },
-        "started_at": "2026-12-28T22:00:24.552372+00:00"
-      }
-    ]
+      "queue_seconds": 14.0,
+      "job_seconds": 432.0
+    }
   },
   {
     "schema_version": 1,
@@ -349,343 +336,12 @@
     },
     "github": {
       "repository": "lockyer-labs/runnersbench",
-      "run_id": "52318962350",
+      "run_id": "52535707908",
       "run_attempt": "1",
-      "sha": "977a45d8388d8ce08a0a8e2ac4f35b70536d5ea9"
+      "sha": "7b495d90bec070d913a518051e159360a7789ce7"
     },
-    "started_at": "2026-12-28T14:50:09.551904+00:00",
-    "finished_at": "2026-12-28T14:57:51.140400+00:00",
-    "system": {
-      "cpu": {
-        "model": "AMD EPYC",
-        "vendor": "AuthenticAMD",
-        "arch": "x86_64",
-        "logical_cpus": 4,
-        "available_cpus": 4,
-        "threads_per_core": "1",
-        "sockets": "1",
-        "max_mhz": null,
-        "l3_cache": "16 MiB (1 instance)",
-        "hypervisor": "KVM",
-        "flags": {
-          "avx2": true,
-          "avx512f": true,
-          "sha_ni": true,
-          "aes": true,
-          "vaes": true,
-          "asimd": false,
-          "sve": false,
-          "sve2": false,
-          "sha2": false
-        },
-        "cgroup_cpu_max": null,
-        "lscpu": {
-          "Architecture": "x86_64",
-          "CPU op-mode(s)": "32-bit, 64-bit",
-          "Address sizes": "52 bits physical, 57 bits virtual",
-          "Byte Order": "Little Endian",
-          "CPU(s)": "4",
-          "On-line CPU(s) list": "0-3",
-          "Vendor ID": "AuthenticAMD",
-          "Model name": "AMD EPYC",
-          "CPU family": "25",
-          "Model": "160",
-          "Thread(s) per core": "1",
-          "Core(s) per socket": "4",
-          "Socket(s)": "1",
-          "Stepping": "2",
-          "BogoMIPS": "4593.09",
-          "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload vgif vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm flush_l1d",
-          "Virtualization": "AMD-V",
-          "Hypervisor vendor": "KVM",
-          "Virtualization type": "full",
-          "L1d cache": "128 KiB (4 instances)",
-          "L1i cache": "128 KiB (4 instances)",
-          "L2 cache": "4 MiB (4 instances)",
-          "L3 cache": "16 MiB (1 instance)",
-          "NUMA node(s)": "1",
-          "NUMA node0 CPU(s)": "0-3",
-          "Vulnerability Gather data sampling": "Not affected",
-          "Vulnerability Ghostwrite": "Not affected",
-          "Vulnerability Indirect target selection": "Not affected",
-          "Vulnerability Itlb multihit": "Not affected",
-          "Vulnerability L1tf": "Not affected",
-          "Vulnerability Mds": "Not affected",
-          "Vulnerability Meltdown": "Not affected",
-          "Vulnerability Mmio stale data": "Not affected",
-          "Vulnerability Old microcode": "Not affected",
-          "Vulnerability Reg file data sampling": "Not affected",
-          "Vulnerability Retbleed": "Not affected",
-          "Vulnerability Spec rstack overflow": "Mitigation; Safe RET",
-          "Vulnerability Spec store bypass": "Mitigation; Speculative Store Bypass disabled via prctl",
-          "Vulnerability Spectre v1": "Mitigation; usercopy/swapgs barriers and __user pointer sanitization",
-          "Vulnerability Spectre v2": "Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP disabled; PBRSB-eIBRS Not affected; BHI Not affected",
-          "Vulnerability Srbds": "Not affected",
-          "Vulnerability Tsa": "Not affected",
-          "Vulnerability Tsx async abort": "Not affected",
-          "Vulnerability Vmscape": "Not affected"
-        }
-      },
-      "memory": {
-        "total_bytes": 18459648000,
-        "cgroup_max": null
-      },
-      "disk": {
-        "workdir": "/home/runner/actions-runner/_work/_temp",
-        "total_bytes": 42286809088,
-        "free_bytes": 35678654464,
-        "mount": "/dev/vda ext4   rw,relatime",
-        "devices": [
-          {
-            "name": "vda",
-            "size": "40G",
-            "type": "disk",
-            "rota": true,
-            "model": null
-          }
-        ]
-      },
-      "os": {
-        "pretty_name": "Ubuntu 24.04.5 LTS",
-        "kernel": "6.18.56+",
-        "image_os": null,
-        "image_version": null
-      },
-      "virtualization": null,
-      "virtualization_layers": {
-        "vm": null,
-        "container": null
-      },
-      "dmi": {
-        "sys_vendor": null,
-        "product_name": null,
-        "product_version": null,
-        "board_vendor": null,
-        "bios_vendor": null,
-        "chassis_vendor": null
-      },
-      "network": {
-        "ip": "195.154.103.42",
-        "city": "Paris",
-        "region": "Île-de-France",
-        "country": "FR",
-        "loc": "48.8534,2.3488",
-        "org": "AS12876 Scaleway SAS"
-      },
-      "runner": {
-        "name": "rcr-21e1c011f5194da58dde",
-        "environment": "self-hosted"
-      },
-      "tools": {
-        "docker": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
-        "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
-        "python": "3.12.16"
-      },
-      "wall_seconds": 0.629977389000004
-    },
-    "benchmarks": {
-      "apt_install": {
-        "manager": "apt",
-        "update_seconds": 6.6383794609999995,
-        "seconds": 13.066058831999996,
-        "wall_seconds": 13.066065402000007
-      },
-      "cpu_single": {
-        "threads": 1,
-        "events_per_second": 3734.81,
-        "wall_seconds": 15.010201964000004
-      },
-      "cpu_multi": {
-        "threads": 4,
-        "events_per_second": 14938.39,
-        "wall_seconds": 15.009497216,
-        "cpu_accounting": {
-          "wall_seconds": 15.009806611000002,
-          "steal_pct": 0.016655562958027982,
-          "cpu_per_wall": 3.9965568880839455,
-          "nr_throttled": 0,
-          "throttled_ms": 0.0
-        }
-      },
-      "memory": {
-        "threads": 4,
-        "buffer": "256M",
-        "mib_per_second": 44987.78,
-        "wall_seconds": 16.569160646
-      },
-      "disk": {
-        "seq_write": {
-          "mb_per_second": 242.94071,
-          "iops": 230.626573,
-          "p99_latency_us": 734003.2,
-          "direct": true
-        },
-        "seq_read": {
-          "mb_per_second": 1241.291421,
-          "iops": 1182.721152,
-          "p99_latency_us": 16318.464,
-          "direct": true
-        },
-        "rand_read": {
-          "mb_per_second": 474.233028,
-          "iops": 115777.414839,
-          "p99_latency_us": 333.824,
-          "direct": true
-        },
-        "rand_write": {
-          "mb_per_second": 94.247172,
-          "iops": 23007.504815,
-          "p99_latency_us": 29229.056,
-          "direct": true
-        },
-        "wall_seconds": 69.779875076
-      },
-      "fsync": {
-        "writes_per_second": 2728.827117,
-        "sync_mean_us": 356.47628797,
-        "sync_p99_us": 544.768,
-        "wall_seconds": 10.308173452999995
-      },
-      "download": {
-        "mb_per_second": 582.5827205024805,
-        "bytes": 1000000000,
-        "seconds": 1.7164944390000016,
-        "streams": 4,
-        "requests": 20,
-        "errors": [],
-        "cache_status": {
-          "HIT, HIT": 20
-        },
-        "warmup": {
-          "mb_per_second": 198.8906723185649,
-          "bytes": 1000000000,
-          "requests": 20,
-          "cache_status": {
-            "HIT, HIT": 16,
-            "HIT, MISS": 4
-          }
-        },
-        "wall_seconds": 6.744799401999984
-      },
-      "compile_redis": {
-        "version": "8.10.3",
-        "jobs": 4,
-        "seconds": 77.344270978,
-        "github_download": {
-          "mb_per_second": 2.644908,
-          "bytes": 4780701,
-          "seconds": 1.807511,
-          "connect_seconds": 0.029155,
-          "ttfb_seconds": 0.432707
-        },
-        "cpu_accounting": {
-          "wall_seconds": 77.344271639,
-          "steal_pct": 0.006472282450406136,
-          "cpu_per_wall": 2.375755335283881,
-          "nr_throttled": 0,
-          "throttled_ms": 0.0
-        },
-        "wall_seconds": 79.48176623500001
-      },
-      "posthog_lint": {
-        "seconds": 11.739261658999965,
-        "ruff_check_seconds": 4.492657356999985,
-        "ruff_format_seconds": 3.2416085140000064,
-        "oxlint_seconds": 4.004995787999974,
-        "setup_seconds": 15.33552960000003,
-        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
-        "ruff": "0.15.22",
-        "oxlint": "1.78.0",
-        "wall_seconds": 29.724658218000002
-      },
-      "posthog_typecheck": {
-        "seconds": 53.16135556300003,
-        "diagnostics": 720,
-        "setup_seconds": 15.403125416000023,
-        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
-        "ty": "0.0.82",
-        "wall_seconds": 71.46051306699997
-      },
-      "zod_test": {
-        "seconds": 80.42616283899997,
-        "tests": 8323,
-        "setup_seconds": 46.698791812000024,
-        "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
-        "nub": "0.8.3",
-        "node": "24.23.0",
-        "wall_seconds": 128.785228319
-      },
-      "cache": {
-        "size_mb": 1024,
-        "save_seconds": 9.384420156478882,
-        "restore_seconds": 20.219693422317505
-      },
-      "docker": {
-        "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
-        "cache": "gha",
-        "cache_hosts": [
-          "artifactcache.actions.githubusercontent.com",
-          "results-receiver.actions.githubusercontent.com"
-        ],
-        "fetch_seconds": 0.815324430000004,
-        "build_seconds": 290.795750663,
-        "unique_edit": true,
-        "cached_seconds": 82.023615167
-      }
-    },
-    "only": null,
-    "cpu_accounting": {
-      "wall_seconds": 461.58849976999994,
-      "steal_pct": 0.01193945610350423,
-      "cpu_per_wall": 2.2453353116822172,
-      "nr_throttled": 0,
-      "throttled_ms": 0.0
-    },
-    "timing": {
-      "queue_seconds": 17.0,
-      "job_seconds": 517.0
-    },
-    "updates": [
-      {
-        "benchmarks": [
-          "docker"
-        ],
-        "github": {
-          "repository": "lockyer-labs/runnersbench",
-          "run_id": "52394494254",
-          "run_attempt": "1",
-          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
-        },
-        "started_at": "2026-12-28T22:00:24.450088+00:00"
-      }
-    ]
-  },
-  {
-    "schema_version": 1,
-    "benchmark_version": 6,
-    "spec": {
-      "provider": "runcloud",
-      "name": "Run Cloud",
-      "label": "runcloud-standard-4",
-      "arch": "x64",
-      "price_per_minute": 0.00138888,
-      "billing": {
-        "increment_seconds": 1
-      },
-      "enabled": true,
-      "notes": "run.cloud. Ubuntu 24.04, 4 vCPU, 16 GB, one fresh Firecracker microVM per job, restored from a prewarmed snapshot. Billed per second as sandbox usage: $0.00000492 per physical core-second (one core is two vCPUs) plus $0.00000083175 per GiB-second.",
-      "pricing_source": "https://run.cloud/pricing",
-      "rep": 3,
-      "slug": "runcloud-standard-4"
-    },
-    "github": {
-      "repository": "lockyer-labs/runnersbench",
-      "run_id": "52318962350",
-      "run_attempt": "1",
-      "sha": "977a45d8388d8ce08a0a8e2ac4f35b70536d5ea9"
-    },
-    "started_at": "2026-12-28T14:51:00.073548+00:00",
-    "finished_at": "2026-12-28T14:57:14.560011+00:00",
+    "started_at": "2026-12-29T13:58:42.023438+00:00",
+    "finished_at": "2026-12-29T14:04:06.257656+00:00",
     "system": {
       "cpu": {
         "model": "AMD EPYC",
@@ -725,7 +381,7 @@
           "Core(s) per socket": "4",
           "Socket(s)": "1",
           "Stepping": "2",
-          "BogoMIPS": "7300.01",
+          "BogoMIPS": "7299.98",
           "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold vgif vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm flush_l1d",
           "Virtualization": "AMD-V",
           "Hypervisor vendor": "KVM",
@@ -753,6 +409,322 @@
           "Vulnerability Spectre v2": "Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP disabled; PBRSB-eIBRS Not affected; BHI Not affected",
           "Vulnerability Srbds": "Not affected",
           "Vulnerability Tsa": "Mitigation; Clear CPU buffers user/kernel boundary",
+          "Vulnerability Tsx async abort": "Not affected",
+          "Vulnerability Vmscape": "Not affected"
+        }
+      },
+      "memory": {
+        "total_bytes": 18459648000,
+        "cgroup_max": null
+      },
+      "disk": {
+        "workdir": "/home/runner/actions-runner/_work/_temp",
+        "total_bytes": 42286809088,
+        "free_bytes": 35678601216,
+        "mount": "/dev/vda ext4   rw,relatime",
+        "devices": [
+          {
+            "name": "vda",
+            "size": "40G",
+            "type": "disk",
+            "rota": true,
+            "model": null
+          }
+        ]
+      },
+      "os": {
+        "pretty_name": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.18.56+",
+        "image_os": null,
+        "image_version": null
+      },
+      "virtualization": null,
+      "virtualization_layers": {
+        "vm": null,
+        "container": null
+      },
+      "dmi": {
+        "sys_vendor": null,
+        "product_name": null,
+        "product_version": null,
+        "board_vendor": null,
+        "bios_vendor": null,
+        "chassis_vendor": null
+      },
+      "network": {
+        "ip": "138.201.204.10",
+        "city": "Falkenstein",
+        "region": "Saxony",
+        "country": "DE",
+        "loc": "50.4779,12.3713",
+        "org": "AS24940 Hetzner Online GmbH"
+      },
+      "runner": {
+        "name": "rcr-bbe34dab17714bc9a685",
+        "environment": "self-hosted"
+      },
+      "tools": {
+        "docker": "Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2",
+        "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+        "python": "3.12.16"
+      },
+      "wall_seconds": 0.21514514000000418
+    },
+    "benchmarks": {
+      "apt_install": {
+        "manager": "apt",
+        "update_seconds": 1.891108181000007,
+        "seconds": 10.265487613000005,
+        "wall_seconds": 10.265490563
+      },
+      "cpu_single": {
+        "threads": 1,
+        "events_per_second": 6188.01,
+        "wall_seconds": 15.005674903
+      },
+      "cpu_multi": {
+        "threads": 4,
+        "events_per_second": 22671.89,
+        "wall_seconds": 15.005799212999989,
+        "cpu_accounting": {
+          "wall_seconds": 15.00599365299999,
+          "steal_pct": 0.01665833749791771,
+          "cpu_per_wall": 3.995183816968661,
+          "nr_throttled": 0,
+          "throttled_ms": 0.0
+        }
+      },
+      "memory": {
+        "threads": 4,
+        "buffer": "256M",
+        "mib_per_second": 27923.94,
+        "wall_seconds": 16.179970810000015
+      },
+      "disk": {
+        "seq_write": {
+          "mb_per_second": 222.213406,
+          "iops": 210.863252,
+          "p99_latency_us": 843055.104,
+          "direct": true
+        },
+        "seq_read": {
+          "mb_per_second": 5006.966127,
+          "iops": 4773.948403,
+          "p99_latency_us": 3981.312,
+          "direct": true
+        },
+        "rand_read": {
+          "mb_per_second": 644.181668,
+          "iops": 157268.782081,
+          "p99_latency_us": 261.12,
+          "direct": true
+        },
+        "rand_write": {
+          "mb_per_second": 455.696266,
+          "iops": 111251.853323,
+          "p99_latency_us": 272.384,
+          "direct": true
+        },
+        "wall_seconds": 69.57161972
+      },
+      "fsync": {
+        "writes_per_second": 5427.757224,
+        "sync_mean_us": 179.203905274,
+        "sync_p99_us": 254.976,
+        "wall_seconds": 10.293144958999989
+      },
+      "download": {
+        "mb_per_second": 94.93025958773707,
+        "bytes": 950096577,
+        "seconds": 10.008363836000001,
+        "streams": 4,
+        "requests": 20,
+        "errors": [],
+        "cache_status": {
+          "HIT, HIT": 20
+        },
+        "warmup": {
+          "mb_per_second": 89.1916043749952,
+          "bytes": 892726648,
+          "requests": 20,
+          "cache_status": {
+            "HIT, HIT": 20
+          }
+        },
+        "wall_seconds": 20.017597013000028
+      },
+      "compile_redis": {
+        "version": "8.10.3",
+        "jobs": 4,
+        "seconds": 30.614694444999998,
+        "github_download": {
+          "mb_per_second": 15.246478,
+          "bytes": 4780701,
+          "seconds": 0.313561,
+          "connect_seconds": 0.024305,
+          "ttfb_seconds": 0.181711
+        },
+        "cpu_accounting": {
+          "wall_seconds": 30.614694805,
+          "steal_pct": 0.008163931749530574,
+          "cpu_per_wall": 3.5857429152640545,
+          "nr_throttled": 0,
+          "throttled_ms": 0.0
+        },
+        "wall_seconds": 31.06884923299998
+      },
+      "posthog_lint": {
+        "seconds": 6.61030004700001,
+        "ruff_check_seconds": 2.502272823999988,
+        "ruff_format_seconds": 2.03291088200001,
+        "oxlint_seconds": 2.0751163410000117,
+        "setup_seconds": 11.327943618999996,
+        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
+        "ruff": "0.15.22",
+        "oxlint": "1.78.0",
+        "wall_seconds": 19.30397804400002
+      },
+      "posthog_typecheck": {
+        "seconds": 26.29760133299999,
+        "diagnostics": 720,
+        "setup_seconds": 10.573833954000008,
+        "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
+        "ty": "0.0.82",
+        "wall_seconds": 38.27308499399999
+      },
+      "zod_test": {
+        "seconds": 50.57516913500001,
+        "tests": 8323,
+        "setup_seconds": 21.113018173,
+        "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
+        "nub": "0.8.3",
+        "node": "24.23.0",
+        "wall_seconds": 74.025781284
+      },
+      "cache": {
+        "size_mb": 1024,
+        "save_seconds": 31.403358459472656,
+        "restore_seconds": 46.54761481285095
+      },
+      "docker": {
+        "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
+        "cache": "gha",
+        "cache_hosts": [
+          "artifactcache.actions.githubusercontent.com",
+          "results-receiver.actions.githubusercontent.com"
+        ],
+        "fetch_seconds": 0.7839804170000022,
+        "build_seconds": 296.227753088,
+        "unique_edit": true,
+        "cached_seconds": 290.847190359
+      }
+    },
+    "only": null,
+    "cpu_accounting": {
+      "wall_seconds": 324.234234659,
+      "steal_pct": 0.016985269139310092,
+      "cpu_per_wall": 2.1776238889226787,
+      "nr_throttled": 0,
+      "throttled_ms": 0.0
+    },
+    "timing": {
+      "queue_seconds": 14.0,
+      "job_seconds": 422.0
+    }
+  },
+  {
+    "schema_version": 1,
+    "benchmark_version": 6,
+    "spec": {
+      "provider": "runcloud",
+      "name": "Run Cloud",
+      "label": "runcloud-standard-4",
+      "arch": "x64",
+      "price_per_minute": 0.00138888,
+      "billing": {
+        "increment_seconds": 1
+      },
+      "enabled": true,
+      "notes": "run.cloud. Ubuntu 24.04, 4 vCPU, 16 GB, one fresh Firecracker microVM per job, restored from a prewarmed snapshot. Billed per second as sandbox usage: $0.00000492 per physical core-second (one core is two vCPUs) plus $0.00000083175 per GiB-second.",
+      "pricing_source": "https://run.cloud/pricing",
+      "rep": 3,
+      "slug": "runcloud-standard-4"
+    },
+    "github": {
+      "repository": "lockyer-labs/runnersbench",
+      "run_id": "52535707908",
+      "run_attempt": "1",
+      "sha": "7b495d90bec070d913a518051e159360a7789ce7"
+    },
+    "started_at": "2026-12-29T13:58:02.866180+00:00",
+    "finished_at": "2026-12-29T14:02:57.603772+00:00",
+    "system": {
+      "cpu": {
+        "model": "AMD EPYC",
+        "vendor": "AuthenticAMD",
+        "arch": "x86_64",
+        "logical_cpus": 4,
+        "available_cpus": 4,
+        "threads_per_core": "1",
+        "sockets": "1",
+        "max_mhz": null,
+        "l3_cache": "16 MiB (1 instance)",
+        "hypervisor": "KVM",
+        "flags": {
+          "avx2": true,
+          "avx512f": true,
+          "sha_ni": true,
+          "aes": true,
+          "vaes": true,
+          "asimd": false,
+          "sve": false,
+          "sve2": false,
+          "sha2": false
+        },
+        "cgroup_cpu_max": null,
+        "lscpu": {
+          "Architecture": "x86_64",
+          "CPU op-mode(s)": "32-bit, 64-bit",
+          "Address sizes": "52 bits physical, 57 bits virtual",
+          "Byte Order": "Little Endian",
+          "CPU(s)": "4",
+          "On-line CPU(s) list": "0-3",
+          "Vendor ID": "AuthenticAMD",
+          "Model name": "AMD EPYC",
+          "CPU family": "25",
+          "Model": "160",
+          "Thread(s) per core": "1",
+          "Core(s) per socket": "4",
+          "Socket(s)": "1",
+          "Stepping": "2",
+          "BogoMIPS": "4593.08",
+          "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology nonstop_tsc cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd perfmon_v2 ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_bf16 clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload vgif vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq rdpid fsrm flush_l1d",
+          "Virtualization": "AMD-V",
+          "Hypervisor vendor": "KVM",
+          "Virtualization type": "full",
+          "L1d cache": "128 KiB (4 instances)",
+          "L1i cache": "128 KiB (4 instances)",
+          "L2 cache": "4 MiB (4 instances)",
+          "L3 cache": "16 MiB (1 instance)",
+          "NUMA node(s)": "1",
+          "NUMA node0 CPU(s)": "0-3",
+          "Vulnerability Gather data sampling": "Not affected",
+          "Vulnerability Ghostwrite": "Not affected",
+          "Vulnerability Indirect target selection": "Not affected",
+          "Vulnerability Itlb multihit": "Not affected",
+          "Vulnerability L1tf": "Not affected",
+          "Vulnerability Mds": "Not affected",
+          "Vulnerability Meltdown": "Not affected",
+          "Vulnerability Mmio stale data": "Not affected",
+          "Vulnerability Old microcode": "Not affected",
+          "Vulnerability Reg file data sampling": "Not affected",
+          "Vulnerability Retbleed": "Not affected",
+          "Vulnerability Spec rstack overflow": "Mitigation; Safe RET",
+          "Vulnerability Spec store bypass": "Mitigation; Speculative Store Bypass disabled via prctl",
+          "Vulnerability Spectre v1": "Mitigation; usercopy/swapgs barriers and __user pointer sanitization",
+          "Vulnerability Spectre v2": "Mitigation; Enhanced / Automatic IBRS; IBPB conditional; STIBP disabled; PBRSB-eIBRS Not affected; BHI Not affected",
+          "Vulnerability Srbds": "Not affected",
+          "Vulnerability Tsa": "Not affected",
           "Vulnerability Tsx async abort": "Not affected",
           "Vulnerability Vmscape": "Not affected"
         }
@@ -796,15 +768,15 @@
         "chassis_vendor": null
       },
       "network": {
-        "ip": "5.9.143.142",
-        "city": "Falkenstein",
-        "region": "Saxony",
-        "country": "DE",
-        "loc": "50.4779,12.3713",
-        "org": "AS24940 Hetzner Online GmbH"
+        "ip": "195.154.103.33",
+        "city": "Paris",
+        "region": "Île-de-France",
+        "country": "FR",
+        "loc": "48.8534,2.3488",
+        "org": "AS12876 Scaleway SAS"
       },
       "runner": {
-        "name": "rcr-c831795d6b7c4f1fa317",
+        "name": "rcr-af1a87c667d74385ab0b",
         "environment": "self-hosted"
       },
       "tools": {
@@ -812,28 +784,28 @@
         "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
         "python": "3.12.16"
       },
-      "wall_seconds": 0.23379756699999632
+      "wall_seconds": 0.34928659099999493
     },
     "benchmarks": {
       "apt_install": {
         "manager": "apt",
-        "update_seconds": 1.8154065340000045,
-        "seconds": 5.346980334999998,
-        "wall_seconds": 5.346984265000003
+        "update_seconds": 3.872993919999999,
+        "seconds": 9.04713787,
+        "wall_seconds": 9.047143268
       },
       "cpu_single": {
         "threads": 1,
-        "events_per_second": 6248.95,
-        "wall_seconds": 15.005525734000003
+        "events_per_second": 3777.11,
+        "wall_seconds": 15.009820159
       },
       "cpu_multi": {
         "threads": 4,
-        "events_per_second": 24020.88,
-        "wall_seconds": 15.005854763000002,
+        "events_per_second": 14931.61,
+        "wall_seconds": 15.008801288,
         "cpu_accounting": {
-          "wall_seconds": 15.006041603,
+          "wall_seconds": 15.009021637999993,
           "steal_pct": 0.0,
-          "cpu_per_wall": 3.9994132755170932,
+          "cpu_per_wall": 3.9940257563642287,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         }
@@ -841,46 +813,46 @@
       "memory": {
         "threads": 4,
         "buffer": "256M",
-        "mib_per_second": 27547.49,
-        "wall_seconds": 16.145805975000002
+        "mib_per_second": 32408.16,
+        "wall_seconds": 16.798858179000007
       },
       "disk": {
         "seq_write": {
-          "mb_per_second": 584.467023,
-          "iops": 556.395966,
-          "p99_latency_us": 208666.624,
+          "mb_per_second": 106.548739,
+          "iops": 100.617243,
+          "p99_latency_us": 826277.888,
           "direct": true
         },
         "seq_read": {
-          "mb_per_second": 4231.351215,
-          "iops": 4034.264382,
-          "p99_latency_us": 5799.936,
+          "mb_per_second": 2682.878361,
+          "iops": 2557.525663,
+          "p99_latency_us": 9240.576,
           "direct": true
         },
         "rand_read": {
-          "mb_per_second": 579.498672,
-          "iops": 141477.034864,
-          "p99_latency_us": 585.728,
+          "mb_per_second": 395.785659,
+          "iops": 96625.224985,
+          "p99_latency_us": 847.872,
           "direct": true
         },
         "rand_write": {
-          "mb_per_second": 310.254403,
-          "iops": 75743.572666,
-          "p99_latency_us": 432.128,
+          "mb_per_second": 174.286015,
+          "iops": 42548.230118,
+          "p99_latency_us": 11337.728,
           "direct": true
         },
-        "wall_seconds": 69.42435450400001
+        "wall_seconds": 70.25229900699999
       },
       "fsync": {
-        "writes_per_second": 1823.017698,
-        "sync_mean_us": 542.5961678369999,
-        "sync_p99_us": 5996.544,
-        "wall_seconds": 10.281324058000024
+        "writes_per_second": 2391.160884,
+        "sync_mean_us": 407.849636489,
+        "sync_p99_us": 561.152,
+        "wall_seconds": 10.333163071000001
       },
       "download": {
-        "mb_per_second": 92.01221980233609,
-        "bytes": 921257902,
-        "seconds": 10.012342968999974,
+        "mb_per_second": 616.9693598449308,
+        "bytes": 1000000000,
+        "seconds": 1.620826032999986,
         "streams": 4,
         "requests": 20,
         "errors": [],
@@ -888,67 +860,62 @@
           "HIT, HIT": 20
         },
         "warmup": {
-          "mb_per_second": 62.74301511615154,
-          "bytes": 643455031,
-          "requests": 15,
+          "mb_per_second": 369.29534723772724,
+          "bytes": 1000000000,
+          "requests": 20,
           "cache_status": {
-            "HIT, HIT": 14
+            "HIT, HIT": 20
           }
         },
-        "wall_seconds": 20.26797073900002
+        "wall_seconds": 4.329063312999978
       },
       "compile_redis": {
         "version": "8.10.3",
         "jobs": 4,
-        "seconds": 41.68382738500003,
+        "seconds": 46.49568550699999,
         "github_download": {
-          "mb_per_second": 14.099659,
+          "mb_per_second": 11.794298,
           "bytes": 4780701,
-          "seconds": 0.339065,
-          "connect_seconds": 0.030563,
-          "ttfb_seconds": 0.206117
+          "seconds": 0.40534,
+          "connect_seconds": 0.029114,
+          "ttfb_seconds": 0.230447
         },
         "cpu_accounting": {
-          "wall_seconds": 41.683828095000024,
-          "steal_pct": 0.030013806350921424,
-          "cpu_per_wall": 3.5817861703999507,
+          "wall_seconds": 46.49568603800003,
+          "steal_pct": 0.010748642983823293,
+          "cpu_per_wall": 3.485870105616612,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         },
-        "wall_seconds": 42.18992637500003
+        "wall_seconds": 47.18145653200003
       },
       "posthog_lint": {
-        "seconds": 9.111904996000078,
-        "ruff_check_seconds": 3.5488954540000464,
-        "ruff_format_seconds": 2.8154853249999974,
-        "oxlint_seconds": 2.7475242170000342,
-        "setup_seconds": 15.592379082000036,
+        "seconds": 10.75663228000002,
+        "ruff_check_seconds": 4.145715470000027,
+        "ruff_format_seconds": 3.1668971870000178,
+        "oxlint_seconds": 3.444019622999974,
+        "setup_seconds": 15.409734034999985,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ruff": "0.15.22",
         "oxlint": "1.78.0",
-        "wall_seconds": 26.39811801000002
+        "wall_seconds": 28.816846210999984
       },
       "posthog_typecheck": {
-        "seconds": 51.796483489000025,
+        "seconds": 48.99724922500002,
         "diagnostics": 720,
-        "setup_seconds": 12.480063114000018,
+        "setup_seconds": 14.084799927000006,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ty": "0.0.82",
-        "wall_seconds": 66.12972102499998
+        "wall_seconds": 65.85110999700004
       },
       "zod_test": {
-        "seconds": 48.69713472899997,
-        "tests": 8323,
-        "setup_seconds": 33.431093841999996,
-        "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
-        "nub": "0.8.3",
-        "node": "24.23.0",
-        "wall_seconds": 83.04918588199996
+        "error": "nub install --frozen-lockfile exited 1: nub: /home/runner/actions-runner/_work/_temp/zod/cache/nub is not usable for the runtime cache (runtime cache ancestor is writable and non-sticky); trying the next location\nnub: /tmp/nub-1001 is not usable for the runtime cache (runtime cache ancestor is writable and non-sticky); trying the next location\nnub: could not extract the embedded runtime (no writable cache dir); set XDG_CACHE_HOME to a writable path\n  linker  isolated (.npmrc)\n\nnub 0.8.3\n█████████████░░  997/1093 pkgs · 54.1 MB / ~56.7 MB · 27.8 MB/s · ETA 187ms\n  × stream error for typescript@6.0.3: HTTP error: error decoding response\n  │ body\n  │ chain: typia@9.7.2 > typescript@6.0.3",
+        "wall_seconds": 6.742503091999993
       },
       "cache": {
         "size_mb": 1024,
-        "save_seconds": 25.994303703308105,
-        "restore_seconds": 58.72336173057556
+        "save_seconds": 17.206841468811035,
+        "restore_seconds": 17.373513221740723
       },
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
@@ -957,37 +924,23 @@
           "artifactcache.actions.githubusercontent.com",
           "results-receiver.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 0.7797537229999989,
-        "build_seconds": 282.247461332,
+        "fetch_seconds": 0.8516258269999994,
+        "build_seconds": 276.625333555,
         "unique_edit": true,
-        "cached_seconds": 89.225073632
+        "cached_seconds": 185.97930785199998
       }
     },
     "only": null,
     "cpu_accounting": {
-      "wall_seconds": 374.486468208,
-      "steal_pct": 0.04492393104511838,
-      "cpu_per_wall": 2.15439897697955,
+      "wall_seconds": 294.737598791,
+      "steal_pct": 0.005957041222725262,
+      "cpu_per_wall": 2.2753125483509837,
       "nr_throttled": 0,
       "throttled_ms": 0.0
     },
     "timing": {
-      "queue_seconds": 14.0,
-      "job_seconds": 482.0
-    },
-    "updates": [
-      {
-        "benchmarks": [
-          "docker"
-        ],
-        "github": {
-          "repository": "lockyer-labs/runnersbench",
-          "run_id": "52394494254",
-          "run_attempt": "1",
-          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
-        },
-        "started_at": "2026-12-28T22:00:27.994559+00:00"
-      }
-    ]
+      "queue_seconds": 15.0,
+      "job_seconds": 353.0
+    }
   }
 ]

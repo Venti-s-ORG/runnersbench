@@ -20,12 +20,12 @@
     },
     "github": {
       "repository": "lockyer-labs/runnersbench",
-      "run_id": "52318962350",
+      "run_id": "52535707908",
       "run_attempt": "1",
-      "sha": "977a45d8388d8ce08a0a8e2ac4f35b70536d5ea9"
+      "sha": "7b495d90bec070d913a518051e159360a7789ce7"
     },
-    "started_at": "2026-12-28T14:49:52.177198+00:00",
-    "finished_at": "2026-12-28T14:54:47.351213+00:00",
+    "started_at": "2026-12-29T13:57:58.100366+00:00",
+    "finished_at": "2026-12-29T14:00:56.088812+00:00",
     "system": {
       "cpu": {
         "model": "AMD EPYC-Genoa Processor",
@@ -65,8 +65,8 @@
           "Core(s) per socket": "1",
           "Socket(s)": "4",
           "Stepping": "0",
-          "BogoMIPS": "5192.91",
-          "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl xtopology cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload vgif vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid movdiri movdir64b overflow_recov succor fsrm avx512_vp2intersect flush_l1d arch_capabilities",
+          "BogoMIPS": "5192.86",
+          "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl xtopology cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid avx512f avx512dq adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload vgif vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid movdiri movdir64b overflow_recov succor avx512_vp2intersect flush_l1d arch_capabilities",
           "Virtualization": "AMD-V",
           "Hypervisor vendor": "KVM",
           "Virtualization type": "full",
@@ -104,7 +104,7 @@
       "disk": {
         "workdir": "/home/ubuntu/actions-runner/_work/_temp",
         "total_bytes": 154993672192,
-        "free_bytes": 112250511360,
+        "free_bytes": 112250478592,
         "mount": "/dev/vda1 ext4 rw,relatime,discard,errors=remount-ro,commit=30",
         "devices": [
           {
@@ -150,15 +150,15 @@
         "chassis_vendor": "QEMU"
       },
       "network": {
-        "ip": "74.122.202.237",
-        "city": "Chicago",
-        "region": "Illinois",
-        "country": "US",
-        "loc": "41.8500,-87.6500",
+        "ip": "185.55.253.249",
+        "city": "Amsterdam",
+        "region": "North Holland",
+        "country": "NL",
+        "loc": "52.3740,4.8897",
         "org": "AS36480 Bitrise"
       },
       "runner": {
-        "name": "vm-pool-g2-linux-amd-zen5-4c-16g-f996b3e-e0c05e55-36ef",
+        "name": "vm-pool-g2-linux-amd-zen5-4c-16g-eed4240-e0c05e55-36ef",
         "environment": "self-hosted"
       },
       "tools": {
@@ -166,75 +166,43 @@
         "gcc": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
         "python": "3.12.16"
       },
-      "wall_seconds": 0.14177646999999638
+      "wall_seconds": 0.22736696300000148
     },
     "benchmarks": {
       "apt_install": {
-        "manager": "apt",
-        "update_seconds": 7.213237939999999,
-        "seconds": 12.323637800999997,
-        "wall_seconds": 12.323641496
+        "error": "['sudo', 'timeout', '-k', '10', '300', 'env', 'DEBIAN_FRONTEND=noninteractive', 'apt-get', 'update', '-qq'] exited 100: W: OpenPGP signature verification failed: https://prod-cdn.packages.k8s.io/repositories/isv:/kubernetes:/core:/stable:/v1.35/deb  InRelease: The following signatures were invalid: EXPKEYSIG 234654DA9A296436 isv:kubernetes OBS Project <isv:kubernetes@build.opensuse.org>\nE: The repository 'https://pkgs.k8s.io/core:/stable:/v1.35/deb  InRelease' is not signed.",
+        "wall_seconds": 6.720298727999996
       },
       "cpu_single": {
-        "threads": 1,
-        "events_per_second": 5129.22,
-        "wall_seconds": 15.004492558000003
+        "error": "[Errno 2] No such file or directory: 'sysbench'",
+        "wall_seconds": 0.0003599739999984308
       },
       "cpu_multi": {
-        "threads": 4,
-        "events_per_second": 10701.12,
-        "wall_seconds": 15.004582169000003,
+        "error": "[Errno 2] No such file or directory: 'sysbench'",
+        "wall_seconds": 0.0003483590000001868,
         "cpu_accounting": {
-          "wall_seconds": 15.004793598999996,
-          "steal_pct": 0.0,
-          "cpu_per_wall": 3.9972046669137273,
+          "wall_seconds": 0.0006088959999956955,
+          "cpu_per_wall": 3.2846331721905524,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         }
       },
       "memory": {
-        "threads": 4,
-        "buffer": "256M",
-        "mib_per_second": 30840.51,
-        "wall_seconds": 15.212991587000005
+        "error": "[Errno 2] No such file or directory: 'sysbench'",
+        "wall_seconds": 0.00031323000000327283
       },
       "disk": {
-        "seq_write": {
-          "mb_per_second": 5125.680456,
-          "iops": 4887.163423,
-          "p99_latency_us": 8847.36,
-          "direct": true
-        },
-        "seq_read": {
-          "mb_per_second": 47266.585069,
-          "iops": 45075.861609,
-          "p99_latency_us": 561.152,
-          "direct": true
-        },
-        "rand_read": {
-          "mb_per_second": 689.53966,
-          "iops": 168342.510499,
-          "p99_latency_us": 305.152,
-          "direct": true
-        },
-        "rand_write": {
-          "mb_per_second": 688.423984,
-          "iops": 168070.19532,
-          "p99_latency_us": 313.344,
-          "direct": true
-        },
-        "wall_seconds": 69.73813415100001
+        "error": "[Errno 2] No such file or directory: 'fio'",
+        "wall_seconds": 0.00035979400000485384
       },
       "fsync": {
-        "writes_per_second": 6403.659634,
-        "sync_mean_us": 154.239124182,
-        "sync_p99_us": 242.688,
-        "wall_seconds": 10.346132211999986
+        "error": "[Errno 2] No such file or directory: 'fio'",
+        "wall_seconds": 0.0003389650000045208
       },
       "download": {
-        "mb_per_second": 669.6969090082182,
+        "mb_per_second": 542.7546250064652,
         "bytes": 1000000000,
-        "seconds": 1.493212805000013,
+        "seconds": 1.842453208000002,
         "streams": 4,
         "requests": 20,
         "errors": [],
@@ -242,67 +210,67 @@
           "HIT, HIT": 20
         },
         "warmup": {
-          "mb_per_second": 703.4465446461626,
+          "mb_per_second": 366.22708707737405,
           "bytes": 1000000000,
           "requests": 20,
           "cache_status": {
             "HIT, HIT": 20
           }
         },
-        "wall_seconds": 2.9149421550000056
+        "wall_seconds": 4.573271372000001
       },
       "compile_redis": {
         "version": "8.10.3",
         "jobs": 4,
-        "seconds": 41.072385537,
+        "seconds": 40.579056604,
         "github_download": {
-          "mb_per_second": 14.71261,
+          "mb_per_second": 8.601012,
           "bytes": 4780701,
-          "seconds": 0.324939,
-          "connect_seconds": 0.047392,
-          "ttfb_seconds": 0.145649
+          "seconds": 0.55583,
+          "connect_seconds": 0.019228,
+          "ttfb_seconds": 0.41806
         },
         "cpu_accounting": {
-          "wall_seconds": 41.072386397,
-          "steal_pct": 0.0060916179337231965,
-          "cpu_per_wall": 3.778279827717409,
+          "wall_seconds": 40.57905763500001,
+          "steal_pct": 0.006166748889985201,
+          "cpu_per_wall": 3.736050781751969,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         },
-        "wall_seconds": 41.48038308600002
+        "wall_seconds": 41.259736164
       },
       "posthog_lint": {
-        "seconds": 7.784808497000029,
-        "ruff_check_seconds": 3.0390099010000142,
-        "ruff_format_seconds": 2.693099697000008,
-        "oxlint_seconds": 2.0526988990000063,
-        "setup_seconds": 3.6569815940000012,
+        "seconds": 7.979720055999991,
+        "ruff_check_seconds": 3.053302580999997,
+        "ruff_format_seconds": 2.6763238869999952,
+        "oxlint_seconds": 2.2500935879999986,
+        "setup_seconds": 10.453045981000002,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ruff": "0.15.22",
         "oxlint": "1.78.0",
-        "wall_seconds": 12.148694855000002
+        "wall_seconds": 19.077934815999996
       },
       "posthog_typecheck": {
-        "seconds": 27.51283868400003,
+        "seconds": 30.813289980999997,
         "diagnostics": 720,
-        "setup_seconds": 3.592915683000001,
+        "setup_seconds": 9.370311891,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ty": "0.0.82",
-        "wall_seconds": 31.812165943999986
+        "wall_seconds": 40.90631327199999
       },
       "zod_test": {
-        "seconds": 47.75309868400001,
+        "seconds": 47.69726868500001,
         "tests": 8323,
-        "setup_seconds": 15.87012017699999,
+        "setup_seconds": 17.118442680000015,
         "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
         "nub": "0.8.3",
         "node": "24.23.0",
-        "wall_seconds": 64.03984528299998
+        "wall_seconds": 65.21909642900002
       },
       "cache": {
         "size_mb": 1024,
-        "save_seconds": 5.859020233154297,
-        "restore_seconds": 5.931599855422974
+        "save_seconds": 11.160299301147461,
+        "restore_seconds": 12.287655591964722
       },
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
@@ -311,39 +279,25 @@
           "172.17.0.1",
           "artifactcache.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 0.43009808300000074,
-        "build_seconds": 154.405167917,
-        "cache_export_error": "docker buildx build exited 1: failed to build: failed to receive status: rpc error: code = Unavailable desc = error reading from server: EOF",
+        "fetch_seconds": 0.5453824780000005,
+        "build_seconds": 170.36309164699998,
+        "cache_export_error": "error writing layer blob: PUT http://172.17.0.1:8080/upload/…",
         "unique_edit": true,
-        "error": "the cold build couldn't save its layers to the cache: docker buildx build exited 1: failed to build: failed to receive status: rpc error: code = Unavailable desc = error reading from server: EOF"
+        "error": "the cold build couldn't save its layers to the cache: error writing layer blob: PUT http://172.17.0.1:8080/upload/…"
       }
     },
     "only": null,
     "cpu_accounting": {
-      "wall_seconds": 295.174044514,
-      "steal_pct": 0.005950002975001487,
-      "cpu_per_wall": 2.32583635234716,
+      "wall_seconds": 177.988460836,
+      "steal_pct": 0.01689664883131512,
+      "cpu_per_wall": 2.752488277604738,
       "nr_throttled": 0,
       "throttled_ms": 0.0
     },
     "timing": {
-      "queue_seconds": 28.0,
-      "job_seconds": 319.0
-    },
-    "updates": [
-      {
-        "benchmarks": [
-          "docker"
-        ],
-        "github": {
-          "repository": "lockyer-labs/runnersbench",
-          "run_id": "52394494254",
-          "run_attempt": "1",
-          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
-        },
-        "started_at": "2026-12-28T22:00:23.618174+00:00"
-      }
-    ]
+      "queue_seconds": 27.0,
+      "job_seconds": 219.0
+    }
   },
   {
     "schema_version": 1,
@@ -366,12 +320,12 @@
     },
     "github": {
       "repository": "lockyer-labs/runnersbench",
-      "run_id": "52318962350",
+      "run_id": "52535707908",
       "run_attempt": "1",
-      "sha": "977a45d8388d8ce08a0a8e2ac4f35b70536d5ea9"
+      "sha": "7b495d90bec070d913a518051e159360a7789ce7"
     },
-    "started_at": "2026-12-28T14:49:47.020305+00:00",
-    "finished_at": "2026-12-28T14:54:43.283403+00:00",
+    "started_at": "2026-12-29T13:57:57.802042+00:00",
+    "finished_at": "2026-12-29T14:01:03.311693+00:00",
     "system": {
       "cpu": {
         "model": "AMD EPYC-Genoa Processor",
@@ -412,7 +366,7 @@
           "Socket(s)": "4",
           "Stepping": "0",
           "BogoMIPS": "5192.90",
-          "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl xtopology cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload vgif vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid movdiri movdir64b overflow_recov succor fsrm avx512_vp2intersect flush_l1d arch_capabilities",
+          "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl xtopology cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid avx512f avx512dq adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload vgif vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid movdiri movdir64b overflow_recov succor avx512_vp2intersect flush_l1d arch_capabilities",
           "Virtualization": "AMD-V",
           "Hypervisor vendor": "KVM",
           "Virtualization type": "full",
@@ -450,7 +404,7 @@
       "disk": {
         "workdir": "/home/ubuntu/actions-runner/_work/_temp",
         "total_bytes": 154993672192,
-        "free_bytes": 112250499072,
+        "free_bytes": 112250482688,
         "mount": "/dev/vda1 ext4 rw,relatime,discard,errors=remount-ro,commit=30",
         "devices": [
           {
@@ -496,15 +450,15 @@
         "chassis_vendor": "QEMU"
       },
       "network": {
-        "ip": "74.122.202.236",
-        "city": "Chicago",
-        "region": "Illinois",
-        "country": "US",
-        "loc": "41.8500,-87.6500",
+        "ip": "185.55.253.248",
+        "city": "Amsterdam",
+        "region": "North Holland",
+        "country": "NL",
+        "loc": "52.3740,4.8897",
         "org": "AS36480 Bitrise"
       },
       "runner": {
-        "name": "vm-pool-g2-linux-amd-zen5-4c-16g-22c3f7b-e0c05e55-36ef",
+        "name": "vm-pool-g2-linux-amd-zen5-4c-16g-8533c4d-e0c05e55-36ef",
         "environment": "self-hosted"
       },
       "tools": {
@@ -512,75 +466,43 @@
         "gcc": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
         "python": "3.12.16"
       },
-      "wall_seconds": 0.13149409700000092
+      "wall_seconds": 0.23196633799999944
     },
     "benchmarks": {
       "apt_install": {
-        "manager": "apt",
-        "update_seconds": 6.111896113,
-        "seconds": 10.621919687000002,
-        "wall_seconds": 10.621924082
+        "error": "['sudo', 'timeout', '-k', '10', '300', 'env', 'DEBIAN_FRONTEND=noninteractive', 'apt-get', 'update', '-qq'] exited 100: W: OpenPGP signature verification failed: https://prod-cdn.packages.k8s.io/repositories/isv:/kubernetes:/core:/stable:/v1.35/deb  InRelease: The following signatures were invalid: EXPKEYSIG 234654DA9A296436 isv:kubernetes OBS Project <isv:kubernetes@build.opensuse.org>\nE: The repository 'https://pkgs.k8s.io/core:/stable:/v1.35/deb  InRelease' is not signed.",
+        "wall_seconds": 6.921486337999994
       },
       "cpu_single": {
-        "threads": 1,
-        "events_per_second": 5151.69,
-        "wall_seconds": 15.004286814999993
+        "error": "[Errno 2] No such file or directory: 'sysbench'",
+        "wall_seconds": 0.000492712999999867
       },
       "cpu_multi": {
-        "threads": 4,
-        "events_per_second": 10741.96,
-        "wall_seconds": 15.004449907000009,
+        "error": "[Errno 2] No such file or directory: 'sysbench'",
+        "wall_seconds": 0.0005146829999986835,
         "cpu_accounting": {
-          "wall_seconds": 15.004880974999992,
-          "steal_pct": 0.016661112962345886,
-          "cpu_per_wall": 3.993431144161411,
+          "wall_seconds": 0.0008487300000012965,
+          "cpu_per_wall": 0.0,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         }
       },
       "memory": {
-        "threads": 4,
-        "buffer": "256M",
-        "mib_per_second": 32371.59,
-        "wall_seconds": 15.212310418000001
+        "error": "[Errno 2] No such file or directory: 'sysbench'",
+        "wall_seconds": 0.00044705999999905544
       },
       "disk": {
-        "seq_write": {
-          "mb_per_second": 4851.795536,
-          "iops": 4626.033058,
-          "p99_latency_us": 11337.728,
-          "direct": true
-        },
-        "seq_read": {
-          "mb_per_second": 47546.396397,
-          "iops": 45342.710486,
-          "p99_latency_us": 561.152,
-          "direct": true
-        },
-        "rand_read": {
-          "mb_per_second": 707.265966,
-          "iops": 172670.221985,
-          "p99_latency_us": 296.96,
-          "direct": true
-        },
-        "rand_write": {
-          "mb_per_second": 694.948204,
-          "iops": 169663.022465,
-          "p99_latency_us": 309.248,
-          "direct": true
-        },
-        "wall_seconds": 69.739123251
+        "error": "[Errno 2] No such file or directory: 'fio'",
+        "wall_seconds": 0.0005672660000044516
       },
       "fsync": {
-        "writes_per_second": 6225.277472,
-        "sync_mean_us": 158.758498354,
-        "sync_p99_us": 224.256,
-        "wall_seconds": 10.347310753000016
+        "error": "[Errno 2] No such file or directory: 'fio'",
+        "wall_seconds": 0.000507624000000817
       },
       "download": {
-        "mb_per_second": 671.2885586545284,
+        "mb_per_second": 535.4603563574693,
         "bytes": 1000000000,
-        "seconds": 1.4896723430000236,
+        "seconds": 1.8675518889999907,
         "streams": 4,
         "requests": 20,
         "errors": [],
@@ -588,67 +510,67 @@
           "HIT, HIT": 20
         },
         "warmup": {
-          "mb_per_second": 643.6846577841601,
+          "mb_per_second": 368.0923987954144,
           "bytes": 1000000000,
           "requests": 20,
           "cache_status": {
             "HIT, HIT": 20
           }
         },
-        "wall_seconds": 3.043387267000014
+        "wall_seconds": 4.584511663999997
       },
       "compile_redis": {
         "version": "8.10.3",
         "jobs": 4,
-        "seconds": 40.240144633,
+        "seconds": 40.56724359100001,
         "github_download": {
-          "mb_per_second": 11.697822,
+          "mb_per_second": 9.184806,
           "bytes": 4780701,
-          "seconds": 0.408683,
-          "connect_seconds": 0.048856,
-          "ttfb_seconds": 0.248108
+          "seconds": 0.520501,
+          "connect_seconds": 0.019203,
+          "ttfb_seconds": 0.385973
         },
         "cpu_accounting": {
-          "wall_seconds": 40.24014553399999,
-          "steal_pct": 0.02487252829250093,
-          "cpu_per_wall": 3.771719435551285,
+          "wall_seconds": 40.567244151,
+          "steal_pct": 0.01850709438618137,
+          "cpu_per_wall": 3.6848679797815436,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         },
-        "wall_seconds": 40.730310299999985
+        "wall_seconds": 41.19803028300001
       },
       "posthog_lint": {
-        "seconds": 7.646844794999993,
-        "ruff_check_seconds": 3.023401187000019,
-        "ruff_format_seconds": 2.6643595349999885,
-        "oxlint_seconds": 1.9590840729999854,
-        "setup_seconds": 4.089889666999994,
+        "seconds": 8.133327359000006,
+        "ruff_check_seconds": 3.1647204540000047,
+        "ruff_format_seconds": 2.7209764370000045,
+        "oxlint_seconds": 2.247630467999997,
+        "setup_seconds": 9.83891354699999,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ruff": "0.15.22",
         "oxlint": "1.78.0",
-        "wall_seconds": 12.402003774000008
+        "wall_seconds": 18.735859663
       },
       "posthog_typecheck": {
-        "seconds": 31.82392157800001,
+        "seconds": 32.590872563000005,
         "diagnostics": 720,
-        "setup_seconds": 3.8626700580000204,
+        "setup_seconds": 9.62855866000001,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ty": "0.0.82",
-        "wall_seconds": 36.407912092000004
+        "wall_seconds": 42.972227247999996
       },
       "zod_test": {
-        "seconds": 46.297733625000035,
+        "seconds": 48.697134853999984,
         "tests": 8323,
-        "setup_seconds": 15.909416251999971,
+        "setup_seconds": 21.724390037999996,
         "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
         "nub": "0.8.3",
         "node": "24.23.0",
-        "wall_seconds": 62.612629442000014
+        "wall_seconds": 70.86040998299998
       },
       "cache": {
         "size_mb": 1024,
-        "save_seconds": 7.521442651748657,
-        "restore_seconds": 4.336061954498291
+        "save_seconds": 10.701792240142822,
+        "restore_seconds": 10.712494611740112
       },
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
@@ -657,39 +579,25 @@
           "172.17.0.1",
           "artifactcache.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 0.3900328870000003,
-        "build_seconds": 139.74113602,
-        "cache_export_error": "docker buildx build exited 1: failed to build: failed to receive status: rpc error: code = Unavailable desc = error reading from server: EOF",
+        "fetch_seconds": 0.8146170549999994,
+        "build_seconds": 161.162309502,
+        "cache_export_error": "error writing layer blob: PUT http://172.17.0.1:8080/upload/…",
         "unique_edit": true,
-        "error": "the cold build couldn't save its layers to the cache: docker buildx build exited 1: failed to build: failed to receive status: rpc error: code = Unavailable desc = error reading from server: EOF"
+        "error": "the cold build couldn't save its layers to the cache: error writing layer blob: PUT http://172.17.0.1:8080/upload/…"
       }
     },
     "only": null,
     "cpu_accounting": {
-      "wall_seconds": 296.263108514,
-      "steal_pct": 0.015238740264138163,
-      "cpu_per_wall": 2.2700081538104158,
+      "wall_seconds": 185.509663161,
+      "steal_pct": 0.014864262259638123,
+      "cpu_per_wall": 2.696447643085158,
       "nr_throttled": 0,
       "throttled_ms": 0.0
     },
     "timing": {
-      "queue_seconds": 24.0,
-      "job_seconds": 318.0
-    },
-    "updates": [
-      {
-        "benchmarks": [
-          "docker"
-        ],
-        "github": {
-          "repository": "lockyer-labs/runnersbench",
-          "run_id": "52394494254",
-          "run_attempt": "1",
-          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
-        },
-        "started_at": "2026-12-28T22:00:26.878150+00:00"
-      }
-    ]
+      "queue_seconds": 29.0,
+      "job_seconds": 224.0
+    }
   },
   {
     "schema_version": 1,
@@ -712,12 +620,12 @@
     },
     "github": {
       "repository": "lockyer-labs/runnersbench",
-      "run_id": "52318962350",
+      "run_id": "52535707908",
       "run_attempt": "1",
-      "sha": "977a45d8388d8ce08a0a8e2ac4f35b70536d5ea9"
+      "sha": "7b495d90bec070d913a518051e159360a7789ce7"
     },
-    "started_at": "2026-12-28T14:49:50.300732+00:00",
-    "finished_at": "2026-12-28T14:54:56.285101+00:00",
+    "started_at": "2026-12-29T13:57:57.249606+00:00",
+    "finished_at": "2026-12-29T14:01:03.293245+00:00",
     "system": {
       "cpu": {
         "model": "AMD EPYC-Genoa Processor",
@@ -757,8 +665,8 @@
           "Core(s) per socket": "1",
           "Socket(s)": "4",
           "Stepping": "0",
-          "BogoMIPS": "5192.94",
-          "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl xtopology cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload vgif vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid movdiri movdir64b overflow_recov succor fsrm avx512_vp2intersect flush_l1d arch_capabilities",
+          "BogoMIPS": "5192.88",
+          "Flags": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl xtopology cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp ibrs_enhanced vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 invpcid avx512f avx512dq adx smap avx512ifma clflushopt clwb avx512cd sha_ni avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx_vnni avx512_bf16 clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload vgif vnmi avx512vbmi umip pku ospke avx512_vbmi2 gfni vaes vpclmulqdq avx512_vnni avx512_bitalg avx512_vpopcntdq la57 rdpid movdiri movdir64b overflow_recov succor avx512_vp2intersect flush_l1d arch_capabilities",
           "Virtualization": "AMD-V",
           "Hypervisor vendor": "KVM",
           "Virtualization type": "full",
@@ -790,13 +698,13 @@
         }
       },
       "memory": {
-        "total_bytes": 16759238656,
+        "total_bytes": 16759246848,
         "cgroup_max": null
       },
       "disk": {
         "workdir": "/home/ubuntu/actions-runner/_work/_temp",
         "total_bytes": 154993672192,
-        "free_bytes": 112250507264,
+        "free_bytes": 112250478592,
         "mount": "/dev/vda1 ext4 rw,relatime,discard,errors=remount-ro,commit=30",
         "devices": [
           {
@@ -842,15 +750,15 @@
         "chassis_vendor": "QEMU"
       },
       "network": {
-        "ip": "74.122.202.237",
-        "city": "Chicago",
-        "region": "Illinois",
-        "country": "US",
-        "loc": "41.8500,-87.6500",
+        "ip": "185.55.253.248",
+        "city": "Amsterdam",
+        "region": "North Holland",
+        "country": "NL",
+        "loc": "52.3740,4.8897",
         "org": "AS36480 Bitrise"
       },
       "runner": {
-        "name": "vm-pool-g2-linux-amd-zen5-4c-16g-a3cbe7a-e0c05e55-36ef",
+        "name": "vm-pool-g2-linux-amd-zen5-4c-16g-0c7d39d-e0c05e55-36ef",
         "environment": "self-hosted"
       },
       "tools": {
@@ -858,75 +766,43 @@
         "gcc": "gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
         "python": "3.12.16"
       },
-      "wall_seconds": 0.145645039999998
+      "wall_seconds": 0.2352094629999968
     },
     "benchmarks": {
       "apt_install": {
-        "manager": "apt",
-        "update_seconds": 6.914470155000004,
-        "seconds": 11.624241427000001,
-        "wall_seconds": 11.624245131999999
+        "error": "['sudo', 'timeout', '-k', '10', '300', 'env', 'DEBIAN_FRONTEND=noninteractive', 'apt-get', 'update', '-qq'] exited 100: W: OpenPGP signature verification failed: https://prod-cdn.packages.k8s.io/repositories/isv:/kubernetes:/core:/stable:/v1.35/deb  InRelease: The following signatures were invalid: EXPKEYSIG 234654DA9A296436 isv:kubernetes OBS Project <isv:kubernetes@build.opensuse.org>\nE: The repository 'https://pkgs.k8s.io/core:/stable:/v1.35/deb  InRelease' is not signed.",
+        "wall_seconds": 6.818635978000003
       },
       "cpu_single": {
-        "threads": 1,
-        "events_per_second": 5141.6,
-        "wall_seconds": 15.004434896999996
+        "error": "[Errno 2] No such file or directory: 'sysbench'",
+        "wall_seconds": 0.0004665089999988936
       },
       "cpu_multi": {
-        "threads": 4,
-        "events_per_second": 10714.95,
-        "wall_seconds": 15.004455616000001,
+        "error": "[Errno 2] No such file or directory: 'sysbench'",
+        "wall_seconds": 0.0003221799999977293,
         "cpu_accounting": {
-          "wall_seconds": 15.004659031999992,
-          "steal_pct": 0.016663889351774704,
-          "cpu_per_wall": 3.9947016371494732,
+          "wall_seconds": 0.0005591650000056347,
+          "cpu_per_wall": 0.0,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         }
       },
       "memory": {
-        "threads": 4,
-        "buffer": "256M",
-        "mib_per_second": 29652.6,
-        "wall_seconds": 15.212747234999995
+        "error": "[Errno 2] No such file or directory: 'sysbench'",
+        "wall_seconds": 0.00037436299999882294
       },
       "disk": {
-        "seq_write": {
-          "mb_per_second": 5044.612197,
-          "iops": 4809.850706,
-          "p99_latency_us": 9764.864,
-          "direct": true
-        },
-        "seq_read": {
-          "mb_per_second": 46311.326112,
-          "iops": 44164.855676,
-          "p99_latency_us": 528.384,
-          "direct": true
-        },
-        "rand_read": {
-          "mb_per_second": 701.645537,
-          "iops": 171298.113459,
-          "p99_latency_us": 301.056,
-          "direct": true
-        },
-        "rand_write": {
-          "mb_per_second": 693.560299,
-          "iops": 169324.178388,
-          "p99_latency_us": 305.152,
-          "direct": true
-        },
-        "wall_seconds": 69.74417206899999
+        "error": "[Errno 2] No such file or directory: 'fio'",
+        "wall_seconds": 0.0005381060000004823
       },
       "fsync": {
-        "writes_per_second": 6198.280172,
-        "sync_mean_us": 159.362977996,
-        "sync_p99_us": 228.352,
-        "wall_seconds": 10.347797249999985
+        "error": "[Errno 2] No such file or directory: 'fio'",
+        "wall_seconds": 0.0003968329999963771
       },
       "download": {
-        "mb_per_second": 672.4304888800556,
+        "mb_per_second": 620.439321940776,
         "bytes": 1000000000,
-        "seconds": 1.4871425620000025,
+        "seconds": 1.6117611580000002,
         "streams": 4,
         "requests": 20,
         "errors": [],
@@ -934,67 +810,68 @@
           "HIT, HIT": 20
         },
         "warmup": {
-          "mb_per_second": 695.4209647046355,
+          "mb_per_second": 274.87149012247835,
           "bytes": 1000000000,
           "requests": 20,
           "cache_status": {
-            "HIT, HIT": 20
+            "HIT, HIT": 18,
+            "HIT, MISS": 2
           }
         },
-        "wall_seconds": 2.9252765469999815
+        "wall_seconds": 5.250026149
       },
       "compile_redis": {
         "version": "8.10.3",
         "jobs": 4,
-        "seconds": 43.966643694,
+        "seconds": 41.700565089,
         "github_download": {
-          "mb_per_second": 16.541702,
+          "mb_per_second": 9.165261,
           "bytes": 4780701,
-          "seconds": 0.289009,
-          "connect_seconds": 0.043637,
-          "ttfb_seconds": 0.131347
+          "seconds": 0.521611,
+          "connect_seconds": 0.025009,
+          "ttfb_seconds": 0.380317
         },
         "cpu_accounting": {
-          "wall_seconds": 43.966644465,
-          "steal_pct": 0.005691195720220818,
-          "cpu_per_wall": 3.766376329488214,
+          "wall_seconds": 41.700565850000004,
+          "steal_pct": 0.018001800180018002,
+          "cpu_per_wall": 3.724712790677875,
           "nr_throttled": 0,
           "throttled_ms": 0.0
         },
-        "wall_seconds": 44.35091463399999
+        "wall_seconds": 42.327585521
       },
       "posthog_lint": {
-        "seconds": 8.452201980000012,
-        "ruff_check_seconds": 3.413022570999999,
-        "ruff_format_seconds": 2.8294894080000006,
-        "oxlint_seconds": 2.2096900010000127,
-        "setup_seconds": 3.811235625000023,
+        "seconds": 8.100484586999997,
+        "ruff_check_seconds": 3.1569611740000028,
+        "ruff_format_seconds": 2.8043730450000055,
+        "oxlint_seconds": 2.1391503679999886,
+        "setup_seconds": 9.703723668999999,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ruff": "0.15.22",
         "oxlint": "1.78.0",
-        "wall_seconds": 12.982126908999987
+        "wall_seconds": 18.516147618999995
       },
       "posthog_typecheck": {
-        "seconds": 28.407326547999986,
+        "seconds": 31.52427603800001,
         "diagnostics": 720,
-        "setup_seconds": 3.562433848000012,
+        "setup_seconds": 8.922183633999992,
         "commit": "d6c597dcce1ddda132844d43f99c90a604fef6df",
         "ty": "0.0.82",
-        "wall_seconds": 32.726519945999996
+        "wall_seconds": 41.188964754
       },
       "zod_test": {
-        "seconds": 53.06014601099997,
+        "seconds": 51.917655287,
         "tests": 8323,
-        "setup_seconds": 17.40873954700004,
+        "setup_seconds": 19.36230205199999,
         "commit": "b500a2ee95134f81d74da7911d7378dd2853d042",
         "nub": "0.8.3",
         "node": "24.23.0",
-        "wall_seconds": 70.90933712100002
+        "wall_seconds": 71.70220797099998
       },
       "cache": {
         "size_mb": 1024,
-        "save_seconds": 7.035497188568115,
-        "restore_seconds": 4.9799699783325195
+        "save_seconds": 9.117760419845581,
+        "restore_seconds": 11.26967477798462
       },
       "docker": {
         "image": "plausible/analytics@8ace1f34f6ebc1d6257ffdc6f9e5a16b6728045c",
@@ -1003,38 +880,24 @@
           "172.17.0.1",
           "artifactcache.actions.githubusercontent.com"
         ],
-        "fetch_seconds": 0.39359852600000167,
-        "build_seconds": 154.243690786,
-        "cache_export_error": "error writing layer blob: PUT http://172.17.0.1:8080/upload/…",
+        "fetch_seconds": 0.6200228280000033,
+        "build_seconds": 146.628286196,
+        "cache_export_error": "docker buildx build exited 1: failed to build: failed to receive status: rpc error: code = Unavailable desc = error reading from server: EOF",
         "unique_edit": true,
-        "error": "the cold build couldn't save its layers to the cache: error writing layer blob: PUT http://172.17.0.1:8080/upload/…"
+        "error": "the cold build couldn't save its layers to the cache: docker buildx build exited 1: failed to build: failed to receive status: rpc error: code = Unavailable desc = error reading from server: EOF"
       }
     },
     "only": null,
     "cpu_accounting": {
-      "wall_seconds": 305.984380294,
-      "steal_pct": 0.005739398511036044,
-      "cpu_per_wall": 2.348892934696292,
+      "wall_seconds": 186.043651344,
+      "steal_pct": 0.010774555886274562,
+      "cpu_per_wall": 2.7778524624009813,
       "nr_throttled": 0,
       "throttled_ms": 0.0
     },
     "timing": {
-      "queue_seconds": 25.0,
-      "job_seconds": 329.0
-    },
-    "updates": [
-      {
-        "benchmarks": [
-          "docker"
-        ],
-        "github": {
-          "repository": "lockyer-labs/runnersbench",
-          "run_id": "52394494254",
-          "run_attempt": "1",
-          "sha": "93b27f66d42a375f866dd36bb46907c49b9ef49a"
-        },
-        "started_at": "2026-12-28T22:00:26.483075+00:00"
-      }
-    ]
+      "queue_seconds": 30.0,
+      "job_seconds": 223.0
+    }
   }
 ]
